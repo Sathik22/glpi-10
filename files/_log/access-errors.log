@@ -1,0 +1,378 @@
+2025-06-19 13:50:32 [2@glpi-test]
+User ID: 2 tried to access or perform an action on /front/group_user.form.php with insufficient rights. Additional information: User failed a can* method check for right 4 (CREATE) on item Type: Group_User ID: -1
+	Stack Trace:
+		/var/www/html/glpi/src/CommonDBTM.php:3066 displayRightError()
+		/var/www/html/glpi/front/group_user.form.php:49 check()
+2025-06-20 10:24:50 [@glpi-test]
+User ID:  tried to access or perform an action on /marketplace/glpiinventory/front/menu.php with insufficient rights. Additional information: No additional information given
+	Stack Trace:
+		/var/www/html/glpi/marketplace/glpiinventory/front/menu.php:54 displayRightError()
+2025-06-20 12:56:28 [2@glpi-test]
+User ID: 2 tried to access or perform an action on /front/central.php with insufficient rights. Additional information: The current profile does not use the standard interface
+	Stack Trace:
+		/var/www/html/glpi/src/Session.php:1052 displayRightError()
+		/var/www/html/glpi/front/central.php:87 checkCentralAccess()
+2025-06-23 09:59:50 [2@glpi-test]
+User ID: 2 tried to access or perform an action on /front/computer.php with insufficient rights. Additional information: User is missing the 1 (READ) right for computer
+	Stack Trace:
+		/var/www/html/glpi/src/Session.php:1177 displayRightError()
+		/var/www/html/glpi/front/computer.php:38 checkRight()
+2025-06-23 09:59:53 [2@glpi-test]
+User ID: 2 tried to access or perform an action on /front/computer.php with insufficient rights. Additional information: User is missing the 1 (READ) right for computer
+	Stack Trace:
+		/var/www/html/glpi/src/Session.php:1177 displayRightError()
+		/var/www/html/glpi/front/computer.php:38 checkRight()
+2025-06-23 09:59:54 [2@glpi-test]
+User ID: 2 tried to access or perform an action on /marketplace/glpiinventory/front/config.form.php?itemtype=pluginfusioninventoryconfig&glpi_tab=1 with insufficient rights. Additional information: User is missing the 1 (READ) right for plugin_glpiinventory_configuration
+	Stack Trace:
+		/var/www/html/glpi/src/Session.php:1177 displayRightError()
+		/var/www/html/glpi/marketplace/glpiinventory/front/config.form.php:36 checkRight()
+2025-06-23 10:00:11 [2@glpi-test]
+User ID: 2 tried to access or perform an action on /marketplace/glpiinventory/front/config.form.php?itemtype=pluginfusioninventoryconfig&glpi_tab=1 with insufficient rights. Additional information: User is missing the 1 (READ) right for plugin_glpiinventory_configuration
+	Stack Trace:
+		/var/www/html/glpi/src/Session.php:1177 displayRightError()
+		/var/www/html/glpi/marketplace/glpiinventory/front/config.form.php:36 checkRight()
+2025-06-23 12:01:07 [2@glpi-test]
+User ID: 2 tried to access or perform an action on /front/central.php with insufficient rights. Additional information: The current profile does not use the standard interface
+	Stack Trace:
+		/var/www/html/glpi/src/Session.php:1052 displayRightError()
+		/var/www/html/glpi/front/central.php:87 checkCentralAccess()
+2025-06-23 12:10:45 [2@glpi-test]
+User ID: 2 tried to access or perform an action on /marketplace/fields/front/container.php with insufficient rights. Additional information: User is missing the 1 (Read) right for config
+	Stack Trace:
+		/var/www/html/glpi/src/Session.php:1177 displayRightError()
+		/var/www/html/glpi/marketplace/fields/front/container.php:42 checkRight()
+2025-06-23 12:48:28 [@glpi-test]
+User ID:  tried to access or perform an action on /marketplace/glpiinventory/front/menu.php with insufficient rights. Additional information: No additional information given
+	Stack Trace:
+		/var/www/html/glpi/marketplace/glpiinventory/front/menu.php:54 displayRightError()
+2025-06-23 12:50:20 [2@glpi-test]
+User ID: 2 tried to access or perform an action on /front/central.php with insufficient rights. Additional information: The current profile does not use the standard interface
+	Stack Trace:
+		/var/www/html/glpi/src/Session.php:1052 displayRightError()
+		/var/www/html/glpi/front/central.php:87 checkCentralAccess()
+2025-06-23 12:51:30 [@glpi-test]
+User ID:  tried to access or perform an action on /marketplace/glpiinventory/front/menu.php with insufficient rights. Additional information: No additional information given
+	Stack Trace:
+		/var/www/html/glpi/marketplace/glpiinventory/front/menu.php:54 displayRightError()
+2025-06-23 14:43:48 [2@glpi-test]
+User ID: 2 tried to access or perform an action on /front/central.php with insufficient rights. Additional information: The current profile does not use the standard interface
+	Stack Trace:
+		/var/www/html/glpi/src/Session.php:1052 displayRightError()
+		/var/www/html/glpi/front/central.php:87 checkCentralAccess()
+2025-06-30 11:36:03 [2@glpi-test]
+User ID: 2 tried to access or perform an action on /front/computer.form.php?id=15 with insufficient rights. Additional information: Missing READ right. Cannot view the item.
+	Stack Trace:
+		/var/www/html/glpi/src/CommonDBTM.php:6460 displayRightError()
+		/var/www/html/glpi/src/CommonDBTM.php:6553 displayAccessDeniedPage()
+		/var/www/html/glpi/front/computer.form.php:128 displayFullPageForItem()
+2025-06-30 11:54:11 [2@glpi-test]
+User ID: 2 tried to access or perform an action on /front/ticket.form.php?id=9 with insufficient rights. Additional information: Missing READ right. Cannot view the item.
+	Stack Trace:
+		/var/www/html/glpi/src/CommonDBTM.php:6460 displayRightError()
+		/var/www/html/glpi/src/CommonDBTM.php:6553 displayAccessDeniedPage()
+		/var/www/html/glpi/front/ticket.form.php:265 displayFullPageForItem()
+2025-07-02 09:44:24 [2@glpi-test]
+User ID: 2 tried to access or perform an action on /front/plugin.php with insufficient rights. Additional information: User is missing the 2 (UPDATE) right for config
+	Stack Trace:
+		/var/www/html/glpi/src/Session.php:1177 displayRightError()
+		/var/www/html/glpi/front/plugin.php:38 checkRight()
+2025-07-02 12:59:03 [2@glpi-test]
+User ID: 2 tried to access or perform an action on /front/crontask.php with insufficient rights. Additional information: User is missing the 2 (UPDATE) right for config
+	Stack Trace:
+		/var/www/html/glpi/src/Session.php:1177 displayRightError()
+		/var/www/html/glpi/front/crontask.php:45 checkRight()
+2025-07-02 12:59:07 [2@glpi-test]
+User ID: 2 tried to access or perform an action on /front/crontask.php with insufficient rights. Additional information: User is missing the 2 (UPDATE) right for config
+	Stack Trace:
+		/var/www/html/glpi/src/Session.php:1177 displayRightError()
+		/var/www/html/glpi/front/crontask.php:45 checkRight()
+2025-07-03 08:22:24 [2@glpi-test]
+User ID: 2 tried to access or perform an action on /front/problem.form.php?id=2 with insufficient rights. Additional information: Missing READ right. Cannot view the item.
+	Stack Trace:
+		/var/www/html/glpi/src/CommonDBTM.php:6460 displayRightError()
+		/var/www/html/glpi/src/CommonDBTM.php:6553 displayAccessDeniedPage()
+		/var/www/html/glpi/front/problem.form.php:225 displayFullPageForItem()
+2025-07-03 08:27:17 [2@glpi-test]
+User ID: 2 tried to access or perform an action on /front/problem.php with insufficient rights. Additional information: User is missing all of the following rights: 1024(unknown right name), 1(READ) for problem
+	Stack Trace:
+		/var/www/html/glpi/src/Session.php:1201 displayRightError()
+		/var/www/html/glpi/front/problem.php:38 checkRightsOr()
+2025-07-03 08:27:19 [2@glpi-test]
+User ID: 2 tried to access or perform an action on /front/problem.form.php?id=2 with insufficient rights. Additional information: Missing READ right. Cannot view the item.
+	Stack Trace:
+		/var/www/html/glpi/src/CommonDBTM.php:6460 displayRightError()
+		/var/www/html/glpi/src/CommonDBTM.php:6553 displayAccessDeniedPage()
+		/var/www/html/glpi/front/problem.form.php:225 displayFullPageForItem()
+2025-07-03 08:27:22 [2@glpi-test]
+User ID: 2 tried to access or perform an action on /front/problem.php with insufficient rights. Additional information: User is missing all of the following rights: 1024(unknown right name), 1(READ) for problem
+	Stack Trace:
+		/var/www/html/glpi/src/Session.php:1201 displayRightError()
+		/var/www/html/glpi/front/problem.php:38 checkRightsOr()
+2025-07-03 08:27:23 [2@glpi-test]
+User ID: 2 tried to access or perform an action on /front/problem.php with insufficient rights. Additional information: User is missing all of the following rights: 1024(unknown right name), 1(READ) for problem
+	Stack Trace:
+		/var/www/html/glpi/src/Session.php:1201 displayRightError()
+		/var/www/html/glpi/front/problem.php:38 checkRightsOr()
+2025-07-03 10:54:48 [2@glpi-test]
+User ID: 2 tried to access or perform an action on /front/central.php with insufficient rights. Additional information: The current profile does not use the standard interface
+	Stack Trace:
+		/var/www/html/glpi/src/Session.php:1052 displayRightError()
+		/var/www/html/glpi/front/central.php:87 checkCentralAccess()
+2025-07-04 05:51:37 [2@glpi-test]
+User ID: 2 tried to access or perform an action on /front/change.form.php?id=2 with insufficient rights. Additional information: Missing READ right. Cannot view the item.
+	Stack Trace:
+		/var/www/html/glpi/src/CommonDBTM.php:6460 displayRightError()
+		/var/www/html/glpi/src/CommonDBTM.php:6553 displayAccessDeniedPage()
+		/var/www/html/glpi/front/change.form.php:204 displayFullPageForItem()
+2025-07-04 05:51:54 [2@glpi-test]
+User ID: 2 tried to access or perform an action on /front/change.php with insufficient rights. Additional information: User is missing all of the following rights: 1024(unknown right name), 1(READ) for change
+	Stack Trace:
+		/var/www/html/glpi/src/Session.php:1201 displayRightError()
+		/var/www/html/glpi/front/change.php:38 checkRightsOr()
+2025-07-04 05:56:24 [2@glpi-test]
+User ID: 2 tried to access or perform an action on /front/change.php with insufficient rights. Additional information: User is missing all of the following rights: 1024(unknown right name), 1(READ) for change
+	Stack Trace:
+		/var/www/html/glpi/src/Session.php:1201 displayRightError()
+		/var/www/html/glpi/front/change.php:38 checkRightsOr()
+2025-07-04 05:56:31 [2@glpi-test]
+User ID: 2 tried to access or perform an action on /front/change.form.php?id=2 with insufficient rights. Additional information: Missing READ right. Cannot view the item.
+	Stack Trace:
+		/var/www/html/glpi/src/CommonDBTM.php:6460 displayRightError()
+		/var/www/html/glpi/src/CommonDBTM.php:6553 displayAccessDeniedPage()
+		/var/www/html/glpi/front/change.form.php:204 displayFullPageForItem()
+2025-07-04 10:43:46 [2@glpi-test]
+User ID: 2 tried to access or perform an action on /front/central.php with insufficient rights. Additional information: The current profile does not use the standard interface
+	Stack Trace:
+		/var/www/html/glpi/src/Session.php:1052 displayRightError()
+		/var/www/html/glpi/front/central.php:87 checkCentralAccess()
+2025-07-07 09:47:57 [2@glpi-test]
+User ID: 2 tried to access or perform an action on /front/central.php with insufficient rights. Additional information: The current profile does not use the standard interface
+	Stack Trace:
+		/var/www/html/glpi/src/Session.php:1052 displayRightError()
+		/var/www/html/glpi/front/central.php:87 checkCentralAccess()
+2025-07-07 09:47:57 [2@glpi-test]
+User ID: 2 tried to access or perform an action on /front/central.php with insufficient rights. Additional information: The current profile does not use the standard interface
+	Stack Trace:
+		/var/www/html/glpi/src/Session.php:1052 displayRightError()
+		/var/www/html/glpi/front/central.php:87 checkCentralAccess()
+2025-07-07 09:47:59 [2@glpi-test]
+User ID: 2 tried to access or perform an action on /front/change.form.php?id=2 with insufficient rights. Additional information: Missing READ right. Cannot view the item.
+	Stack Trace:
+		/var/www/html/glpi/src/CommonDBTM.php:6460 displayRightError()
+		/var/www/html/glpi/src/CommonDBTM.php:6553 displayAccessDeniedPage()
+		/var/www/html/glpi/front/change.form.php:204 displayFullPageForItem()
+2025-08-13 14:23:56 [2@glpi-test]
+User ID: 2 tried to access or perform an action on /front/change_problem.form.php with insufficient rights. Additional information: User failed a can* method check for right 4 (CREATE) on item Type: Change_Problem ID: -1
+	Stack Trace:
+		/var/www/html/glpi/src/CommonDBTM.php:3066 displayRightError()
+		/var/www/html/glpi/front/change_problem.form.php:44 check()
+2025-08-13 14:24:10 [2@glpi-test]
+User ID: 2 tried to access or perform an action on /front/change_problem.form.php with insufficient rights. Additional information: User failed a can* method check for right 4 (CREATE) on item Type: Change_Problem ID: -1
+	Stack Trace:
+		/var/www/html/glpi/src/CommonDBTM.php:3066 displayRightError()
+		/var/www/html/glpi/front/change_problem.form.php:44 check()
+2025-08-13 14:25:32 [2@glpi-test]
+User ID: 2 tried to access or perform an action on /front/change_problem.form.php with insufficient rights. Additional information: User failed a can* method check for right 4 (CREATE) on item Type: Change_Problem ID: -1
+	Stack Trace:
+		/var/www/html/glpi/src/CommonDBTM.php:3066 displayRightError()
+		/var/www/html/glpi/front/change_problem.form.php:44 check()
+2025-08-14 11:34:56 [2@glpi-test]
+CSRF check failed for User ID: 2 at /front/rule.backup.php
+2025-09-01 08:13:56 [@glpi-test]
+CSRF check failed for User ID:  at /front/login.php
+2025-09-01 08:14:07 [@glpi-test]
+CSRF check failed for User ID:  at /front/login.php
+2025-09-02 09:52:34 [2@glpi-test]
+User ID: 2 tried to access or perform an action on /front/central.php with insufficient rights. Additional information: The current profile does not use the standard interface
+	Stack Trace:
+		/var/www/html/glpi/src/Session.php:1052 displayRightError()
+		/var/www/html/glpi/front/central.php:87 checkCentralAccess()
+2025-09-02 09:52:38 [2@glpi-test]
+User ID: 2 tried to access or perform an action on /front/central.php with insufficient rights. Additional information: The current profile does not use the standard interface
+	Stack Trace:
+		/var/www/html/glpi/src/Session.php:1052 displayRightError()
+		/var/www/html/glpi/front/central.php:87 checkCentralAccess()
+2025-09-02 10:21:53 [2@glpi-test]
+User ID: 2 tried to access or perform an action on /front/user.form.php?id=8 with insufficient rights. Additional information: Missing READ right. Cannot view the item.
+	Stack Trace:
+		/var/www/html/glpi/src/CommonDBTM.php:6460 displayRightError()
+		/var/www/html/glpi/src/CommonDBTM.php:6553 displayAccessDeniedPage()
+		/var/www/html/glpi/front/user.form.php:253 displayFullPageForItem()
+2025-09-04 09:46:31 [2@glpi-test]
+User ID: 2 tried to access or perform an action on /front/central.php with insufficient rights. Additional information: The current profile does not use the standard interface
+	Stack Trace:
+		/var/www/html/glpi/src/Session.php:1052 displayRightError()
+		/var/www/html/glpi/front/central.php:87 checkCentralAccess()
+2025-09-04 09:46:34 [2@glpi-test]
+User ID: 2 tried to access or perform an action on /front/central.php with insufficient rights. Additional information: The current profile does not use the standard interface
+	Stack Trace:
+		/var/www/html/glpi/src/Session.php:1052 displayRightError()
+		/var/www/html/glpi/front/central.php:87 checkCentralAccess()
+2025-09-04 09:46:35 [2@glpi-test]
+User ID: 2 tried to access or perform an action on /front/central.php with insufficient rights. Additional information: The current profile does not use the standard interface
+	Stack Trace:
+		/var/www/html/glpi/src/Session.php:1052 displayRightError()
+		/var/www/html/glpi/front/central.php:87 checkCentralAccess()
+2025-09-04 09:46:37 [2@glpi-test]
+User ID: 2 tried to access or perform an action on /front/central.php with insufficient rights. Additional information: The current profile does not use the standard interface
+	Stack Trace:
+		/var/www/html/glpi/src/Session.php:1052 displayRightError()
+		/var/www/html/glpi/front/central.php:87 checkCentralAccess()
+2025-09-08 06:21:52 [2@glpi-test]
+User ID: 2 tried to access or perform an action on /front/central.php with insufficient rights. Additional information: The current profile does not use the standard interface
+	Stack Trace:
+		/var/www/html/glpi/src/Session.php:1052 displayRightError()
+		/var/www/html/glpi/front/central.php:87 checkCentralAccess()
+2025-09-08 06:21:56 [2@glpi-test]
+User ID: 2 tried to access or perform an action on /front/central.php with insufficient rights. Additional information: The current profile does not use the standard interface
+	Stack Trace:
+		/var/www/html/glpi/src/Session.php:1052 displayRightError()
+		/var/www/html/glpi/front/central.php:87 checkCentralAccess()
+2025-09-08 06:43:30 [2@glpi-test]
+User ID: 2 tried to access or perform an action on /front/central.php with insufficient rights. Additional information: The current profile does not use the standard interface
+	Stack Trace:
+		/var/www/html/glpi/src/Session.php:1052 displayRightError()
+		/var/www/html/glpi/front/central.php:87 checkCentralAccess()
+2025-09-08 06:43:32 [2@glpi-test]
+User ID: 2 tried to access or perform an action on /front/central.php with insufficient rights. Additional information: The current profile does not use the standard interface
+	Stack Trace:
+		/var/www/html/glpi/src/Session.php:1052 displayRightError()
+		/var/www/html/glpi/front/central.php:87 checkCentralAccess()
+2025-09-09 06:10:41 [2@sadakat]
+User ID: 2 tried to access or perform an action on /front/user.form.php?id=8 with insufficient rights. Additional information: Missing READ right. Cannot view the item.
+	Stack Trace:
+		/var/www/html/glpi/src/CommonDBTM.php:6460 displayRightError()
+		/var/www/html/glpi/src/CommonDBTM.php:6553 displayAccessDeniedPage()
+		/var/www/html/glpi/front/user.form.php:253 displayFullPageForItem()
+2025-09-09 06:16:30 [2@sadakat]
+User ID: 2 tried to access or perform an action on /front/user.form.php?id=8 with insufficient rights. Additional information: Missing READ right. Cannot view the item.
+	Stack Trace:
+		/var/www/html/glpi/src/CommonDBTM.php:6460 displayRightError()
+		/var/www/html/glpi/src/CommonDBTM.php:6553 displayAccessDeniedPage()
+		/var/www/html/glpi/front/user.form.php:253 displayFullPageForItem()
+2025-09-09 06:26:39 [2@sadakat]
+User ID: 2 tried to access or perform an action on /front/user.form.php?id=4 with insufficient rights. Additional information: Missing READ right. Cannot view the item.
+	Stack Trace:
+		/var/www/html/glpi/src/CommonDBTM.php:6460 displayRightError()
+		/var/www/html/glpi/src/CommonDBTM.php:6553 displayAccessDeniedPage()
+		/var/www/html/glpi/front/user.form.php:253 displayFullPageForItem()
+2025-09-09 07:33:30 [2@sadakat]
+User ID: 2 tried to access or perform an action on /front/central.php/ with insufficient rights. Additional information: The current profile does not use the standard interface
+	Stack Trace:
+		/var/www/html/glpi/src/Session.php:1052 displayRightError()
+		/var/www/html/glpi/front/central.php:87 checkCentralAccess()
+2025-09-09 07:33:37 [2@sadakat]
+User ID: 2 tried to access or perform an action on /front/central.php/ with insufficient rights. Additional information: The current profile does not use the standard interface
+	Stack Trace:
+		/var/www/html/glpi/src/Session.php:1052 displayRightError()
+		/var/www/html/glpi/front/central.php:87 checkCentralAccess()
+2025-09-09 07:33:37 [2@sadakat]
+User ID: 2 tried to access or perform an action on /front/central.php/ with insufficient rights. Additional information: The current profile does not use the standard interface
+	Stack Trace:
+		/var/www/html/glpi/src/Session.php:1052 displayRightError()
+		/var/www/html/glpi/front/central.php:87 checkCentralAccess()
+2025-09-09 07:33:39 [2@sadakat]
+User ID: 2 tried to access or perform an action on /front/central.php/ with insufficient rights. Additional information: The current profile does not use the standard interface
+	Stack Trace:
+		/var/www/html/glpi/src/Session.php:1052 displayRightError()
+		/var/www/html/glpi/front/central.php:87 checkCentralAccess()
+2025-09-09 07:33:40 [2@sadakat]
+User ID: 2 tried to access or perform an action on /front/central.php/ with insufficient rights. Additional information: The current profile does not use the standard interface
+	Stack Trace:
+		/var/www/html/glpi/src/Session.php:1052 displayRightError()
+		/var/www/html/glpi/front/central.php:87 checkCentralAccess()
+2025-09-09 15:11:36 [2@sadakat]
+User ID: 2 tried to access or perform an action on /front/marketplace.php with insufficient rights. Additional information: User is missing the 2 (UPDATE) right for config
+	Stack Trace:
+		/var/www/html/glpi/src/Session.php:1177 displayRightError()
+		/var/www/html/glpi/front/marketplace.php:38 checkRight()
+2025-09-09 15:11:39 [2@sadakat]
+User ID: 2 tried to access or perform an action on /front/marketplace.php with insufficient rights. Additional information: User is missing the 2 (UPDATE) right for config
+	Stack Trace:
+		/var/www/html/glpi/src/Session.php:1177 displayRightError()
+		/var/www/html/glpi/front/marketplace.php:38 checkRight()
+2025-09-09 15:11:42 [2@sadakat]
+User ID: 2 tried to access or perform an action on /front/marketplace.php with insufficient rights. Additional information: User is missing the 2 (UPDATE) right for config
+	Stack Trace:
+		/var/www/html/glpi/src/Session.php:1177 displayRightError()
+		/var/www/html/glpi/front/marketplace.php:38 checkRight()
+2025-09-09 15:11:43 [2@sadakat]
+User ID: 2 tried to access or perform an action on /front/marketplace.php with insufficient rights. Additional information: User is missing the 2 (UPDATE) right for config
+	Stack Trace:
+		/var/www/html/glpi/src/Session.php:1177 displayRightError()
+		/var/www/html/glpi/front/marketplace.php:38 checkRight()
+2025-09-10 15:18:22 [2@sadakat]
+CSRF check failed for User ID: 2 at /plugins/guacamole/front/config.form.php
+2025-09-11 05:45:22 [2@sadakat]
+CSRF check failed for User ID: 2 at /plugins/guacamole/front/config.form.php
+2025-09-11 06:29:55 [2@sadakat]
+CSRF check failed for User ID: 2 at /plugins/guacamole/front/config.form.php
+2025-09-11 06:30:00 [2@sadakat]
+CSRF check failed for User ID: 2 at /plugins/guacamole/front/config.form.php
+2025-09-11 06:30:09 [2@sadakat]
+CSRF check failed for User ID: 2 at /plugins/guacamole/front/config.form.php
+2025-09-11 06:40:54 [2@sadakat]
+User ID: 2 tried to access or perform an action on /front/central.php with insufficient rights. Additional information: The current profile does not use the standard interface
+	Stack Trace:
+		/var/www/html/glpi/src/Session.php:1052 displayRightError()
+		/var/www/html/glpi/front/central.php:87 checkCentralAccess()
+2025-09-11 08:08:18 [2@glpi-test]
+CSRF check failed for User ID: 2 at /plugins/guacamole/front/config.form.php
+2025-09-11 11:21:40 [2@glpi-test]
+CSRF check failed for User ID: 2 at /plugins/guacamole/front/config.form.php
+2025-09-11 11:23:26 [2@glpi-test]
+CSRF check failed for User ID: 2 at /plugins/guacamole/front/config.form.php
+2025-09-11 12:11:10 [2@glpi-test]
+CSRF check failed for User ID: 2 at /plugins/guacamole/front/config.form.php
+2025-09-11 13:12:20 [2@glpi-test]
+User ID: 2 tried to access or perform an action on /front/user.form.php?id=8 with insufficient rights. Additional information: Missing READ right. Cannot view the item.
+	Stack Trace:
+		/var/www/html/glpi/src/CommonDBTM.php:6460 displayRightError()
+		/var/www/html/glpi/src/CommonDBTM.php:6553 displayAccessDeniedPage()
+		/var/www/html/glpi/front/user.form.php:253 displayFullPageForItem()
+2025-09-14 12:15:31 [2@glpi-test]
+CSRF check failed for User ID: 2 at /front/massiveaction.php
+2025-09-18 05:41:40 [2@glpi-test]
+CSRF check failed for User ID: 2 at /front/ticket.form.php
+2025-09-18 07:11:55 [2@glpi-test]
+CSRF check failed for User ID: 2 at /plugins/guacamole/front/config.form.php
+2025-09-18 07:12:16 [2@glpi-test]
+CSRF check failed for User ID: 2 at /plugins/guacamole/front/config.form.php
+2025-09-19 12:31:51 [17@glpi-test]
+User ID: 17 tried to access or perform an action on /front/user.form.php?id=17 with insufficient rights. Additional information: Missing READ right. Cannot view the item.
+	Stack Trace:
+		/var/www/html/glpi/src/CommonDBTM.php:6460 displayRightError()
+		/var/www/html/glpi/src/CommonDBTM.php:6553 displayAccessDeniedPage()
+		/var/www/html/glpi/front/user.form.php:253 displayFullPageForItem()
+2025-10-07 09:25:03 [32@glpi-test]
+User ID: 32 tried to access or perform an action on /marketplace/formcreator/ajax/getRestrictedFormDropdownValue.php with insufficient rights. Additional information: No additional information given
+	Stack Trace:
+		/var/www/html/glpi/marketplace/formcreator/ajax/getRestrictedFormDropdownValue.php:38 displayRightError()
+2025-10-07 09:25:06 [32@glpi-test]
+User ID: 32 tried to access or perform an action on /marketplace/formcreator/front/formaccesstype.form.php with insufficient rights. Additional information: User is missing the 2 (Update) right for entity
+	Stack Trace:
+		/var/www/html/glpi/src/Session.php:1177 displayRightError()
+		/var/www/html/glpi/marketplace/formcreator/front/formaccesstype.form.php:34 checkRight()
+2025-10-07 09:25:08 [32@glpi-test]
+CSRF check failed for User ID: 32 at /front/user.form.php
+2025-10-07 09:25:10 [32@glpi-test]
+User ID: 32 tried to access or perform an action on /marketplace/formcreator/front/formaccesstype.form.php with insufficient rights. Additional information: User is missing the 2 (Update) right for entity
+	Stack Trace:
+		/var/www/html/glpi/src/Session.php:1177 displayRightError()
+		/var/www/html/glpi/marketplace/formcreator/front/formaccesstype.form.php:34 checkRight()
+2025-10-07 09:25:13 [32@glpi-test]
+CSRF check failed for User ID: 32 at /front/user.form.php
+2025-10-07 09:25:15 [32@glpi-test]
+User ID: 32 tried to access or perform an action on /marketplace/formcreator/front/formaccesstype.form.php with insufficient rights. Additional information: User is missing the 2 (Update) right for entity
+	Stack Trace:
+		/var/www/html/glpi/src/Session.php:1177 displayRightError()
+		/var/www/html/glpi/marketplace/formcreator/front/formaccesstype.form.php:34 checkRight()
+2025-11-12 11:47:06 [2@glpi-test]
+CSRF check failed for User ID: 2 at /marketplace/genericobject/front/type.form.php
+2026-02-19 05:29:19 [2@Ghouse-glpi10-3]
+CSRF check failed for User ID: 2 at /ajax/dashboard.php
+2026-02-19 07:03:10 [2@Ghouse-glpi10-3]
+CSRF check failed for User ID: 2 at /ajax/dashboard.php
+2026-02-23 11:30:44 [2@Ghouse-glpi10-3]
+CSRF check failed for User ID: 2 at /ajax/dashboard.php

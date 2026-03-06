@@ -1,0 +1,16 @@
+2025-06-19 08:56:09 [2@glpi-test]
+0 seconds for "GLPI Inventory plugin installation"
+2025-06-19 08:56:09 [2@glpi-test]
+0 seconds for "Clean data from old installation of the plugin"
+2025-06-19 08:56:09 [2@glpi-test]
+0 seconds for "Clean rules from old installation of the plugin"
+2025-06-19 08:56:10 [2@glpi-test]
+1 second for "Creation tables in database"
+2025-06-19 08:56:10 [2@glpi-test]
+0 seconds for "Creation of folders"
+2025-06-19 08:56:11 [2@glpi-test]
+1 second for "Initialize profiles"
+2025-06-19 08:56:11 [2@glpi-test]
+0 seconds for "Initialize configuration"
+2025-06-19 08:56:11 [2@glpi-test]
+0 seconds for "Initialize agent TASKS"

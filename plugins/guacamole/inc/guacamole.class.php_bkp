@@ -1,0 +1,162 @@
+<?php
+include_once(GLPI_ROOT . '/inc/includes.php');
+
+class PluginGuacamoleGuacamole extends CommonGLPI {
+    static $rightname = 'computer';
+
+    static function getTypeName($nb = 0) {
+        return __('Guacamole Remote Desktop');
+    }
+
+    function getTabNameForItem(CommonGLPI $item, $withtemplate = 0) {
+        return self::createTabEntry(__('Remote Desktop'));
+    }
+
+    static function displayTabContentForItem(CommonGLPI $item, $tabnum = 1, $withtemplate = 0) {
+        if ($item->getType() == 'Computer') {
+            self::showGuacamoleIframe($item);
+        }
+        return true;
+    }
+
+    static function getGuacamoleConfig() {
+        global $DB;
+        try {
+            if (!isset($DB) || !is_object($DB)) {
+                error_log("getGuacamoleConfig: Database object not initialized");
+                return ['guacamole_url' => '', 'username' => '', 'password' => ''];
+            }
+            if (!$DB->tableExists('glpi_plugin_guacamole_configs')) {
+                error_log("getGuacamoleConfig: Table glpi_plugin_guacamole_configs does not exist");
+                return ['guacamole_url' => '', 'username' => '', 'password' => ''];
+            }
+            $result = $DB->request(['FROM' => 'glpi_plugin_guacamole_configs', 'LIMIT' => 1]);
+            if (!$result->valid()) {
+                error_log("getGuacamoleConfig: Invalid result set from database query");
+                return ['guacamole_url' => '', 'username' => '', 'password' => ''];
+            }
+            $current = $result->current();
+            if (!is_array($current) && $current !== null) {
+                error_log("getGuacamoleConfig: Expected array or null, got " . gettype($current) . ": " . var_export($current, true));
+                return ['guacamole_url' => '', 'username' => '', 'password' => ''];
+            }
+            if ($current === null) {
+                error_log("getGuacamoleConfig: No configuration found in glpi_plugin_guacamole_configs");
+                return ['guacamole_url' => '', 'username' => '', 'password' => ''];
+            }
+            error_log("getGuacamoleConfig: Returning config: " . json_encode($current));
+            return $current;
+        } catch (Exception $e) {
+            error_log("getGuacamoleConfig: Database error: " . $e->getMessage());
+            return ['guacamole_url' => '', 'username' => '', 'password' => ''];
+        }
+    }
+
+    static function getGuacamoleToken() {
+        $config = self::getGuacamoleConfig();
+        if (!is_array($config)) {
+            error_log("getGuacamoleToken: Invalid config type: " . gettype($config) . ": " . var_export($config, true));
+            Session::addMessageAfterRedirect(__('Guacamole configuration missing or invalid'), false, ERROR);
+            return null;
+        }
+        if (empty($config['guacamole_url'])) {
+            Session::addMessageAfterRedirect(__('Guacamole configuration missing'), false, ERROR);
+            return null;
+        }
+        $guacamole_url = rtrim($config['guacamole_url'], '/') . '/api/tokens';
+        $data = [
+            'username' => $config['username'] ?? '',
+            'password' => $config['password'] ?? ''
+        ];
+
+        $ch = curl_init($guacamole_url);
+        curl_setopt($ch, CURLOPT_POST, true);
+        curl_setopt($ch, CURLOPT_POSTFIELDS, http_build_query($data));
+        curl_setopt($ch, CURLOPT_RETURNTRANSFER, true);
+        $response = curl_exec($ch);
+        if (curl_errno($ch)) {
+            error_log("getGuacamoleToken: cURL error: " . curl_error($ch));
+            Session::addMessageAfterRedirect(__('Failed to connect to Guacamole server'), false, ERROR);
+        }
+        curl_close($ch);
+
+        $response_data = json_decode($response, true);
+        return $response_data['authToken'] ?? null;
+    }
+
+    static function getGuacamoleConnections($token) {
+        $config = self::getGuacamoleConfig();
+        if (!is_array($config)) {
+            error_log("getGuacamoleConnections: Invalid config type: " . gettype($config) . ": " . var_export($config, true));
+            Session::addMessageAfterRedirect(__('Guacamole configuration missing or invalid'), false, ERROR);
+            return [];
+        }
+        if (empty($config['guacamole_url'])) {
+            Session::addMessageAfterRedirect(__('Guacamole configuration missing'), false, ERROR);
+            return [];
+        }
+        $guacamole_url = rtrim($config['guacamole_url'], '/') . '/api/session/data/mysql/connections';
+        $ch = curl_init($guacamole_url);
+        curl_setopt($ch, CURLOPT_HTTPHEADER, ["Guacamole-Token: $token"]);
+        curl_setopt($ch, CURLOPT_RETURNTRANSFER, true);
+        $response = curl_exec($ch);
+        if (curl_errno($ch)) {
+            error_log("getGuacamoleConnections: cURL error: " . curl_error($ch));
+            Session::addMessageAfterRedirect(__('Failed to connect to Guacamole server'), false, ERROR);
+        }
+        curl_close($ch);
+
+        return json_decode($response, true) ?? [];
+    }
+
+    static function showGuacamoleIframe(CommonGLPI $item) {
+        $computer_id = $item->getID();
+        $computer = new Computer();
+        $computer->getFromDB($computer_id);
+        $hostname = $computer->fields['name'];
+        $ip_address = $computer->fields['otherserial'] ?? '';
+
+        $token = self::getGuacamoleToken();
+        if (!$token) {
+            echo '<div>' . __('Failed to authenticate with Guacamole') . '</div>';
+            return;
+        }
+
+        $connections = self::getGuacamoleConnections($token);
+        $connection_id = null;
+
+        foreach ($connections as $conn_id => $conn) {
+            if ($conn['attributes']['hostname'] == $hostname || $conn['attributes']['hostname'] == $ip_address) {
+                $connection_id = $conn_id;
+                break;
+            }
+        }
+
+        if ($connection_id) {
+            $config = self::getGuacamoleConfig();
+            if (!is_array($config)) {
+                error_log("showGuacamoleIframe: Invalid config type: " . gettype($config) . ": " . var_export($config, true));
+                Session::addMessageAfterRedirect(__('Guacamole configuration missing or invalid'), false, ERROR);
+                return;
+            }
+            if (empty($config['guacamole_url'])) {
+                Session::addMessageAfterRedirect(__('Guacamole configuration missing'), false, ERROR);
+                return;
+            }
+            $iframe_url = rtrim($config['guacamole_url'], '/') . "/client/c/$connection_id?token=$token";
+            echo "<iframe src='$iframe_url' width='800' height='600' frameborder='0' allowtransparency></iframe>";
+        } else {
+            echo '<div>' . __('No matching Guacamole connection found') . '</div>';
+        }
+    }
+
+    static function addRemoteButton($item) {
+        if ($item->getType() == 'Ticket') {
+            echo "<form action='/plugins/guacamole/front/guacamole.php' method='post'>";
+            echo Html::hidden('_glpi_csrf_token', ['value' => Session::getNewCSRFToken()]);
+            echo "<input type='submit' class='submit' value='Open Remote Desktop' />";
+            echo "</form>";
+        }
+    }
+}
+?>

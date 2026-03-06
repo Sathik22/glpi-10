@@ -1,0 +1,437 @@
+{
+    "action": "inventory",
+    "content": {
+        "accesslog": {
+            "logdate": "2025-09-06 10:42:51"
+        },
+        "bios": {
+            "assettag": "",
+            "bdate": "2016-01-22",
+            "bmanufacturer": "Dell Inc.",
+            "bversion": "2.5.4",
+            "mmanufacturer": "Dell Inc.",
+            "mmodel": "0HJK12",
+            "smanufacturer": "Dell Inc.",
+            "smodel": "PowerEdge R720"
+        },
+        "databases_services": [
+            {
+                "databases": [
+                    {
+                        "creation_date": "2025-07-30 15:11:35",
+                        "is_active": true,
+                        "name": "glpidb",
+                        "size": 53,
+                        "update_date": "2025-09-06 10:42:50"
+                    },
+                    {
+                        "creation_date": "2025-09-02 07:34:28",
+                        "is_active": true,
+                        "name": "guacamole_db",
+                        "size": 0,
+                        "update_date": "2025-09-02 07:34:28"
+                    },
+                    {
+                        "creation_date": "2025-09-06 10:42:51",
+                        "is_active": true,
+                        "name": "information_schema",
+                        "size": 0,
+                        "update_date": "2025-09-06 10:42:51"
+                    },
+                    {
+                        "creation_date": "2025-06-19 06:15:42",
+                        "is_active": true,
+                        "name": "mysql",
+                        "size": 5,
+                        "update_date": "2025-09-05 10:53:57"
+                    },
+                    {
+                        "is_active": true,
+                        "name": "performance_schema",
+                        "size": 0
+                    },
+                    {
+                        "creation_date": "2025-06-19 06:15:42",
+                        "is_active": true,
+                        "name": "sys",
+                        "size": 0,
+                        "update_date": "2025-06-19 06:15:42"
+                    }
+                ],
+                "is_active": true,
+                "last_boot_date": "2025-08-22 13:48:28",
+                "manufacturer": "MariaDB",
+                "name": "MariaDB",
+                "port": 3306,
+                "size": 60,
+                "type": "mysql",
+                "version": "10.11.13-0ubuntu0.24.04.1"
+            }
+        ],
+        "hardware": {
+            "chassis_type": "Rack Mount Chassis",
+            "datelastloggeduser": "Tue Sep 2 06:18",
+            "defaultgateway": "172.16.192.1",
+            "dns": "172.16.0.2",
+            "lastloggeduser": "root",
+            "memory": 4192,
+            "name": "glpi-test",
+            "swap": 1024,
+            "vmsystem": "Physical",
+            "workgroup": "altnix.com"
+        },
+        "processes": [
+            {
+                "cmd": "\/usr\/lib\/systemd\/systemd --system --deserialize=49",
+                "cpuusage": "0.0",
+                "mem": "0.3",
+                "pid": 1,
+                "started": "2025-08-22 13:53:00",
+                "tty": "?",
+                "user": "root",
+                "virtualmemory": 21940
+            },
+            {
+                "cmd": "\/usr\/lib\/systemd\/systemd-logind",
+                "cpuusage": "0.0",
+                "mem": "0.1",
+                "pid": 228,
+                "started": "2025-08-22 13:53:00",
+                "tty": "?",
+                "user": "root",
+                "virtualmemory": 18144
+            },
+            {
+                "cmd": "\/usr\/sbin\/cron -f -P",
+                "cpuusage": "0.0",
+                "mem": "0.0",
+                "pid": 230,
+                "started": "2025-08-22 13:53:00",
+                "tty": "?",
+                "user": "root",
+                "virtualmemory": 3808
+            },
+            {
+                "cmd": "@dbus-daemon --system --address=systemd: --nofork --nopidfile --systemd-activation --syslog-only",
+                "cpuusage": "0.0",
+                "mem": "0.1",
+                "pid": 231,
+                "started": "2025-08-22 13:53:00",
+                "tty": "?",
+                "user": "message+",
+                "virtualmemory": 9800
+            },
+            {
+                "cmd": "glpi-agent: running task Inventory",
+                "cpuusage": "0.0",
+                "mem": "1.6",
+                "pid": 234,
+                "started": "2025-08-22 13:53:00",
+                "tty": "?",
+                "user": "root",
+                "virtualmemory": 117000
+            },
+            {
+                "cmd": "\/usr\/bin\/python3 \/usr\/bin\/networkd-dispatcher --run-startup-triggers",
+                "cpuusage": "0.0",
+                "mem": "0.4",
+                "pid": 240,
+                "started": "2025-08-22 13:53:00",
+                "tty": "?",
+                "user": "root",
+                "virtualmemory": 29396
+            },
+            {
+                "cmd": "\/sbin\/agetty -o -p -- \\u --noclear --keep-baud - 115200,38400,9600 linux",
+                "cpuusage": "0.0",
+                "mem": "0.0",
+                "pid": 253,
+                "started": "2025-08-22 13:53:00",
+                "tty": "pts\/0",
+                "user": "root",
+                "virtualmemory": 2732
+            },
+            {
+                "cmd": "\/sbin\/agetty -o -p -- \\u --noclear - linux",
+                "cpuusage": "0.0",
+                "mem": "0.0",
+                "pid": 255,
+                "started": "2025-08-22 13:53:00",
+                "tty": "pts\/1",
+                "user": "root",
+                "virtualmemory": 2732
+            },
+            {
+                "cmd": "\/sbin\/agetty -o -p -- \\u --noclear - linux",
+                "cpuusage": "0.0",
+                "mem": "0.0",
+                "pid": 256,
+                "started": "2025-08-22 13:53:00",
+                "tty": "pts\/2",
+                "user": "root",
+                "virtualmemory": 2732
+            },
+            {
+                "cmd": "\/usr\/sbin\/snmpd -LOw -u Debian-snmp -g Debian-snmp -I -smux mteTrigger mteTriggerConf -f",
+                "cpuusage": "0.0",
+                "mem": "0.2",
+                "pid": 276,
+                "started": "2025-08-22 13:53:00",
+                "tty": "?",
+                "user": "Debian-+",
+                "virtualmemory": 20160
+            },
+            {
+                "cmd": "\/usr\/sbin\/rsyslogd -n -iNONE",
+                "cpuusage": "0.0",
+                "mem": "0.1",
+                "pid": 308,
+                "started": "2025-08-22 13:53:00",
+                "tty": "?",
+                "user": "syslog",
+                "virtualmemory": 152872
+            },
+            {
+                "cmd": "\/usr\/sbin\/mariadbd",
+                "cpuusage": "0.0",
+                "mem": "4.1",
+                "pid": 366,
+                "started": "2025-08-22 13:53:00",
+                "tty": "?",
+                "user": "mysql",
+                "virtualmemory": 1563200
+            },
+            {
+                "cmd": "\/usr\/lib\/postfix\/sbin\/master -w",
+                "cpuusage": "0.0",
+                "mem": "0.1",
+                "pid": 500,
+                "started": "2025-08-22 13:53:00",
+                "tty": "?",
+                "user": "root",
+                "virtualmemory": 42848
+            },
+            {
+                "cmd": "qmgr -l -t unix -u",
+                "cpuusage": "0.0",
+                "mem": "0.1",
+                "pid": 502,
+                "started": "2025-08-22 13:53:00",
+                "tty": "?",
+                "user": "postfix",
+                "virtualmemory": 43332
+            },
+            {
+                "cmd": "\/usr\/bin\/python3 \/usr\/share\/unattended-upgrades\/unattended-upgrade-shutdown --wait-for-signal",
+                "cpuusage": "0.0",
+                "mem": "0.4",
+                "pid": 47727,
+                "started": "2025-09-02 07:11:00",
+                "tty": "?",
+                "user": "root",
+                "virtualmemory": 106984
+            },
+            {
+                "cmd": "\/usr\/lib\/polkit-1\/polkitd --no-debug",
+                "cpuusage": "0.0",
+                "mem": "0.1",
+                "pid": 47998,
+                "started": "2025-09-02 07:11:00",
+                "tty": "?",
+                "user": "polkitd",
+                "virtualmemory": 308164
+            },
+            {
+                "cmd": "\/usr\/lib\/jvm\/java-21-openjdk-amd64\/bin\/java -Djava.util.logging.config.file=\/opt\/tomcat\/apache-tomcat-10.1.44\/conf\/logging.properties -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager -Djdk.tls.ephemeralDHKeySize=2048 -Djava.protocol.handler.pkgs=org.apache.catalina.webresources -Dsun.io.useCanonCaches=false -Dorg.apache.catalina.security.SecurityListener.UMASK=0027 --add-opens=java.base\/java.lang=ALL-UNNAMED --add-opens=java.base\/java.lang.reflect=ALL-UNNAMED --add-opens=java.base\/java.io=ALL-UNNAMED --add-opens=java.base\/java.util=ALL-UNNAMED --add-opens=java.base\/java.util.concurrent=ALL-UNNAMED --add-opens=java.rmi\/sun.rmi.transport=ALL-UNNAMED -classpath \/opt\/tomcat\/apache-tomcat-10.1.44\/bin\/bootstrap.jar:\/opt\/tomcat\/apache-tomcat-10.1.44\/bin\/tomcat-juli.jar -Dcatalina.base=\/opt\/tomcat\/apache-tomcat-10.1.44 -Dcatalina.home=\/opt\/tomcat\/apache-tomcat-10.1.44 -Djava.io.tmpdir=\/opt\/tomcat\/apache-tomcat-10.1.44\/temp org.apache.catalina.startup.Bootstrap start",
+                "cpuusage": "0.2",
+                "mem": "12.1",
+                "pid": 63039,
+                "started": "2025-09-02 07:41:00",
+                "tty": "?",
+                "user": "tomcat",
+                "virtualmemory": 19398240
+            },
+            {
+                "cmd": "\/usr\/local\/sbin\/guacd -p \/var\/run\/guacd.pid",
+                "cpuusage": "0.0",
+                "mem": "0.2",
+                "pid": 63040,
+                "started": "2025-09-02 07:41:00",
+                "tty": "?",
+                "user": "root",
+                "virtualmemory": 25780
+            },
+            {
+                "cmd": "\/usr\/lib\/systemd\/systemd-networkd",
+                "cpuusage": "0.0",
+                "mem": "0.1",
+                "pid": 68729,
+                "started": "2025-09-03 06:09:00",
+                "tty": "?",
+                "user": "systemd+",
+                "virtualmemory": 18852
+            },
+            {
+                "cmd": "\/usr\/lib\/systemd\/systemd-journald",
+                "cpuusage": "0.0",
+                "mem": "0.6",
+                "pid": 68734,
+                "started": "2025-09-03 06:09:00",
+                "tty": "?",
+                "user": "root",
+                "virtualmemory": 49684
+            },
+            {
+                "cmd": "\/usr\/lib\/systemd\/systemd-resolved",
+                "cpuusage": "0.0",
+                "mem": "0.2",
+                "pid": 68883,
+                "started": "2025-09-03 06:09:00",
+                "tty": "?",
+                "user": "systemd+",
+                "virtualmemory": 21452
+            },
+            {
+                "cmd": "\/usr\/sbin\/apache2 -k start",
+                "cpuusage": "0.0",
+                "mem": "0.7",
+                "pid": 81119,
+                "started": "2025-09-03 06:10:00",
+                "tty": "?",
+                "user": "root",
+                "virtualmemory": 232356
+            },
+            {
+                "cmd": "sshd: \/usr\/sbin\/sshd -D [listener] 0 of 10-100 startups",
+                "cpuusage": "0.0",
+                "mem": "0.1",
+                "pid": 83380,
+                "started": "2025-09-03 10:29:00",
+                "tty": "?",
+                "user": "root",
+                "virtualmemory": 12020
+            },
+            {
+                "cmd": "\/usr\/sbin\/apache2 -k start",
+                "cpuusage": "0.0",
+                "mem": "1.1",
+                "pid": 94377,
+                "started": "2025-09-06 00:05:00",
+                "tty": "?",
+                "user": "www-data",
+                "virtualmemory": 235604
+            },
+            {
+                "cmd": "\/usr\/sbin\/apache2 -k start",
+                "cpuusage": "0.0",
+                "mem": "0.9",
+                "pid": 94378,
+                "started": "2025-09-06 00:05:00",
+                "tty": "?",
+                "user": "www-data",
+                "virtualmemory": 235592
+            },
+            {
+                "cmd": "\/usr\/sbin\/apache2 -k start",
+                "cpuusage": "0.0",
+                "mem": "0.8",
+                "pid": 94379,
+                "started": "2025-09-06 00:05:00",
+                "tty": "?",
+                "user": "www-data",
+                "virtualmemory": 233216
+            },
+            {
+                "cmd": "\/usr\/sbin\/apache2 -k start",
+                "cpuusage": "0.0",
+                "mem": "1.0",
+                "pid": 94380,
+                "started": "2025-09-06 00:05:00",
+                "tty": "?",
+                "user": "www-data",
+                "virtualmemory": 235756
+            },
+            {
+                "cmd": "\/usr\/sbin\/apache2 -k start",
+                "cpuusage": "0.0",
+                "mem": "0.9",
+                "pid": 94381,
+                "started": "2025-09-06 00:05:00",
+                "tty": "?",
+                "user": "www-data",
+                "virtualmemory": 235584
+            },
+            {
+                "cmd": "\/usr\/sbin\/apache2 -k start",
+                "cpuusage": "0.0",
+                "mem": "0.9",
+                "pid": 96549,
+                "started": "2025-09-06 10:35:00",
+                "tty": "?",
+                "user": "www-data",
+                "virtualmemory": 235584
+            },
+            {
+                "cmd": "pickup -l -t unix -u -c",
+                "cpuusage": "0.0",
+                "mem": "0.1",
+                "pid": 96615,
+                "tty": "?",
+                "user": "postfix",
+                "virtualmemory": 43300
+            },
+            {
+                "cmd": "\/usr\/sbin\/apache2 -k start",
+                "cpuusage": "0.0",
+                "mem": "0.3",
+                "pid": 96619,
+                "tty": "?",
+                "user": "www-data",
+                "virtualmemory": 232808
+            },
+            {
+                "cmd": "glpi-agent: task Inventory",
+                "cpuusage": "0.0",
+                "mem": "1.9",
+                "pid": 96620,
+                "tty": "?",
+                "user": "root",
+                "virtualmemory": 144888
+            },
+            {
+                "cmd": "sh -c ps -A -o user,pid,pcpu,pmem,vsz,tty,etime,command 2>\/dev\/null",
+                "cpuusage": "0.0",
+                "mem": "0.0",
+                "pid": 96687,
+                "tty": "?",
+                "user": "root",
+                "virtualmemory": 2800
+            },
+            {
+                "cmd": "ps -A -o user,pid,pcpu,pmem,vsz,tty,etime,command",
+                "cpuusage": "0.0",
+                "mem": "0.0",
+                "pid": 96688,
+                "tty": "?",
+                "user": "root",
+                "virtualmemory": 7892
+            }
+        ],
+        "versionclient": "GLPI-Agent_v1.15-1",
+        "versionprovider": {
+            "comments": [
+                "Built by Debian",
+                "Source time: 2025-06-09 12:47"
+            ],
+            "etime": 7,
+            "name": "GLPI",
+            "perl_exe": "\/usr\/bin\/perl",
+            "perl_version": "v5.38.2",
+            "program": "\/usr\/bin\/glpi-agent",
+            "version": "1.15-1"
+        }
+    },
+    "deviceid": "glpi-test-2025-06-19-08-29-44",
+    "itemtype": "Computer",
+    "partial": true
+}

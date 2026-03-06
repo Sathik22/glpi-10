@@ -1,0 +1,41 @@
+<?php
+function plugin_init_asseteventticket() {
+    global $PLUGIN_HOOKS;
+
+    $PLUGIN_HOOKS['csrf_compliant']['asseteventticket'] = true;
+    $PLUGIN_HOOKS['config_page']['asseteventticket'] = 'front/config.form.php';
+}
+
+function plugin_version_asseteventticket() {
+    return [
+        'name'           => "Asset Event Ticket",
+        'version'        => '1.0.0',
+        'author'         => 'Altnix',
+        'license'        => 'GPLv2+',
+        'homepage'       => '',
+        'minGlpiVersion' => '10.0'
+    ];
+}
+
+function plugin_asseteventticket_check_prerequisites() {
+    if (version_compare(GLPI_VERSION, '10.0', '<')) {
+        echo "Plugin requires GLPI 10.0 or higher";
+        return false;
+    }
+    return true;
+}
+
+function plugin_asseteventticket_check_config() {
+    return true;
+}
+
+// ✅ Install function (required by GLPI)
+function plugin_asseteventticket_install() {
+    return true;  // nothing special to install
+}
+
+// ✅ Uninstall function (optional)
+function plugin_asseteventticket_uninstall() {
+    return true;  // nothing to clean
+}
+

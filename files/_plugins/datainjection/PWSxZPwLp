@@ -1,0 +1,5 @@
+﻿"Name";"Entity";"Status";"Manufacturers";"Serial Number";"Type";"Model";"Operating System - Name";"Locations";"Last Update";"User";"Components - Processors";"Operating System - Version";"Networking - IP";"ID";
+"Sadakat-laptop (11)";"Root Entity";"";"HP";"5CG7480H09";"Convertible";"HP EliteBook x360 1030 G2";"Microsoft Windows 11 Pro";"vashi";"2025-03-25 15:34";"test-user (15)";"Intel Core i5-7300U CPU @ 2.60GHz";"22H2";"172.16.1.37<br>fe80::a4f3:f4d1:a4c8:1f76";"11";
+"Sadakat-laptop (36)";"Root Entity";"";"2.0, Copyright © 2004-2009 Apple Inc., All Rights Reserved";"5CG7480H09";"";"";"";"New York";"2025-03-25 10:36";" ";"";"";"";"36";
+"Sadakat-laptop (56)";"Root Entity";"";"2.0, Copyright © 2004-2009 Apple Inc., All Rights Reserved";"5CG7480H09";"";"";"";"New York";"2025-03-25 10:36";" ";"";"";"";"56";
+"Sadakat-laptop (76)";"Root Entity";"";"2.0, Copyright © 2004-2009 Apple Inc., All Rights Reserved";"5CG7480H09";"";"";"";"New York";"2025-03-25 10:36";" ";"";"";"";"76";

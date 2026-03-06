@@ -1,0 +1,335 @@
+[2025-06-23 13:25:15] glpisqllog.ERROR: DBmysql::doQuery() in /var/www/html/glpi/src/DBmysql.php line 395
+  *** MySQL query error:
+  SQL: UPDATE `glpi_impactitems` SET `parent_id` = '094e0281-4c99-4961-a3d0-28597825dfc1' WHERE `id` = '4'
+  Error: Out of range value for column 'parent_id' at row 1
+  Backtrace :
+  src/DBmysql.php:1499                               DBmysql->doQuery()
+  src/CommonDBTM.php:690                             DBmysql->update()
+  src/CommonDBTM.php:1713                            CommonDBTM->updateInDB()
+  ajax/impact.php:251                                CommonDBTM->update()
+  {"user":"2@glpi-test"} 
+[2025-06-23 13:25:15] glpisqllog.ERROR: DBmysql::doQuery() in /var/www/html/glpi/src/DBmysql.php line 395
+  *** MySQL query error:
+  SQL: UPDATE `glpi_impactitems` SET `parent_id` = '094e0281-4c99-4961-a3d0-28597825dfc1' WHERE `id` = '6'
+  Error: Out of range value for column 'parent_id' at row 1
+  Backtrace :
+  src/DBmysql.php:1499                               DBmysql->doQuery()
+  src/CommonDBTM.php:690                             DBmysql->update()
+  src/CommonDBTM.php:1713                            CommonDBTM->updateInDB()
+  ajax/impact.php:251                                CommonDBTM->update()
+  {"user":"2@glpi-test","mem_usage":"0.002\", 2.29Mio)"} 
+[2025-06-23 13:25:15] glpisqllog.ERROR: DBmysql::doQuery() in /var/www/html/glpi/src/DBmysql.php line 395
+  *** MySQL query error:
+  SQL: UPDATE `glpi_impactitems` SET `parent_id` = '094e0281-4c99-4961-a3d0-28597825dfc1' WHERE `id` = '7'
+  Error: Out of range value for column 'parent_id' at row 1
+  Backtrace :
+  src/DBmysql.php:1499                               DBmysql->doQuery()
+  src/CommonDBTM.php:690                             DBmysql->update()
+  src/CommonDBTM.php:1713                            CommonDBTM->updateInDB()
+  ajax/impact.php:251                                CommonDBTM->update()
+  {"user":"2@glpi-test","mem_usage":"0.002\", 2.29Mio)"} 
+[2025-06-23 15:40:40] glpisqllog.ERROR: DBmysql::doQuery() in /var/www/html/glpi/src/DBmysql.php line 395
+  *** MySQL query error:
+  SQL: SELECT *
+                    FROM `glpi_computers` WHERE 1  AND ( `glpi_computers`.`entities_id` = '0'  )   AND `is_deleted` = '0'  AND `is_template` = '0'  AND `name`='Computer1' AND `states_id`='1' AND `manufacturers_id`='18' AND `serial`='123456' AND `computertypes_id`='5' AND `computermodels_id`='2' AND `locations_id`='1' AND `last_inventory_update`='23-06-2025 13:13' AND `deviceprocessors_id`='Intel(R) Xeon(R) CPU E5-4610 v2 @ 2.30GHz'
+  Error: Unknown column 'deviceprocessors_id' in 'WHERE'
+  Backtrace :
+  src/DBmysql.php:348                                DBmysql->doQuery()
+  ...injection/inc/commoninjectionlib.class.php:1965 
+  ...injection/inc/commoninjectionlib.class.php:1509 PluginDatainjectionCommonInjectionLib->dataAlreadyInDB()
+  ...tainjection/inc/computerinjection.class.php:104 PluginDatainjectionCommonInjectionLib->processAddOrUpdate()
+  marketplace/datainjection/inc/engine.class.php:154 PluginDatainjectionComputerInjection->addOrUpdateObject()
+  ...datainjection/inc/clientinjection.class.php:276 PluginDatainjectionEngine->injectLine()
+  ...datainjection/inc/clientinjection.class.php:226 PluginDatainjectionClientInjection::processInjection()
+  ...datainjection/front/clientinjection.form.php:45 PluginDatainjectionClientInjection::showInjectionForm()
+  {"user":"2@glpi-test"} 
+[2025-06-23 15:40:40] glpisqllog.ERROR: DBmysql::doQuery() in /var/www/html/glpi/src/DBmysql.php line 395
+  *** MySQL query error:
+  SQL: SELECT *
+                    FROM `glpi_computers` WHERE 1  AND ( `glpi_computers`.`entities_id` = '0'  )   AND `is_deleted` = '0'  AND `is_template` = '0'  AND `name`='Computer2' AND `states_id`='1' AND `manufacturers_id`='1' AND `serial`='897654' AND `computertypes_id`='1' AND `computermodels_id`='1' AND `locations_id`='4' AND `last_inventory_update`='23-06-2025 11:50' AND `deviceprocessors_id`='Intel(R) Xeon(R) CPU E5-4610 v2 @ 2.30GHz'
+  Error: Unknown column 'deviceprocessors_id' in 'WHERE'
+  Backtrace :
+  src/DBmysql.php:348                                DBmysql->doQuery()
+  ...injection/inc/commoninjectionlib.class.php:1965 
+  ...injection/inc/commoninjectionlib.class.php:1509 PluginDatainjectionCommonInjectionLib->dataAlreadyInDB()
+  ...tainjection/inc/computerinjection.class.php:104 PluginDatainjectionCommonInjectionLib->processAddOrUpdate()
+  marketplace/datainjection/inc/engine.class.php:154 PluginDatainjectionComputerInjection->addOrUpdateObject()
+  ...datainjection/inc/clientinjection.class.php:276 PluginDatainjectionEngine->injectLine()
+  ...datainjection/inc/clientinjection.class.php:226 PluginDatainjectionClientInjection::processInjection()
+  ...datainjection/front/clientinjection.form.php:45 PluginDatainjectionClientInjection::showInjectionForm()
+  {"user":"2@glpi-test","mem_usage":"0.113\", 3.04Mio)"} 
+[2025-06-23 15:42:47] glpisqllog.ERROR: DBmysql::doQuery() in /var/www/html/glpi/src/DBmysql.php line 395
+  *** MySQL query error:
+  SQL: SELECT *
+                    FROM `glpi_computers` WHERE 1  AND ( `glpi_computers`.`entities_id` = '0'  )   AND `is_deleted` = '0'  AND `is_template` = '0'  AND `name`='Computer1' AND `states_id`='1' AND `manufacturers_id`='18' AND `serial`='123456' AND `computertypes_id`='5' AND `computermodels_id`='2' AND `locations_id`='1' AND `last_inventory_update`='23-06-2025 13:13' AND `deviceprocessors_id`='Intel(R) Xeon(R) CPU E5-4610 v2 @ 2.30GHz'
+  Error: Unknown column 'deviceprocessors_id' in 'WHERE'
+  Backtrace :
+  src/DBmysql.php:348                                DBmysql->doQuery()
+  ...injection/inc/commoninjectionlib.class.php:1965 
+  ...injection/inc/commoninjectionlib.class.php:1509 PluginDatainjectionCommonInjectionLib->dataAlreadyInDB()
+  ...tainjection/inc/computerinjection.class.php:104 PluginDatainjectionCommonInjectionLib->processAddOrUpdate()
+  marketplace/datainjection/inc/engine.class.php:154 PluginDatainjectionComputerInjection->addOrUpdateObject()
+  ...datainjection/inc/clientinjection.class.php:276 PluginDatainjectionEngine->injectLine()
+  ...datainjection/inc/clientinjection.class.php:226 PluginDatainjectionClientInjection::processInjection()
+  ...datainjection/front/clientinjection.form.php:45 PluginDatainjectionClientInjection::showInjectionForm()
+  {"user":"2@glpi-test"} 
+[2025-06-23 15:42:47] glpisqllog.ERROR: DBmysql::doQuery() in /var/www/html/glpi/src/DBmysql.php line 395
+  *** MySQL query error:
+  SQL: SELECT *
+                    FROM `glpi_computers` WHERE 1  AND ( `glpi_computers`.`entities_id` = '0'  )   AND `is_deleted` = '0'  AND `is_template` = '0'  AND `name`='Computer2' AND `states_id`='1' AND `manufacturers_id`='1' AND `serial`='897654' AND `computertypes_id`='1' AND `computermodels_id`='1' AND `locations_id`='4' AND `last_inventory_update`='23-06-2025 11:50' AND `deviceprocessors_id`='Intel(R) Xeon(R) CPU E5-4610 v2 @ 2.30GHz'
+  Error: Unknown column 'deviceprocessors_id' in 'WHERE'
+  Backtrace :
+  src/DBmysql.php:348                                DBmysql->doQuery()
+  ...injection/inc/commoninjectionlib.class.php:1965 
+  ...injection/inc/commoninjectionlib.class.php:1509 PluginDatainjectionCommonInjectionLib->dataAlreadyInDB()
+  ...tainjection/inc/computerinjection.class.php:104 PluginDatainjectionCommonInjectionLib->processAddOrUpdate()
+  marketplace/datainjection/inc/engine.class.php:154 PluginDatainjectionComputerInjection->addOrUpdateObject()
+  ...datainjection/inc/clientinjection.class.php:276 PluginDatainjectionEngine->injectLine()
+  ...datainjection/inc/clientinjection.class.php:226 PluginDatainjectionClientInjection::processInjection()
+  ...datainjection/front/clientinjection.form.php:45 PluginDatainjectionClientInjection::showInjectionForm()
+  {"user":"2@glpi-test","mem_usage":"0.103\", 3.09Mio)"} 
+[2025-06-23 15:47:30] glpisqllog.ERROR: DBmysql::doQuery() in /var/www/html/glpi/src/DBmysql.php line 395
+  *** MySQL query error:
+  SQL: SELECT *
+                    FROM `glpi_computers` WHERE 1  AND ( `glpi_computers`.`entities_id` = '0'  )   AND `is_deleted` = '0'  AND `is_template` = '0'  AND `name`='Computer1' AND `states_id`='1' AND `manufacturers_id`='18' AND `serial`='123456' AND `computertypes_id`='5' AND `computermodels_id`='2' AND `locations_id`='1' AND `deviceprocessors_id`='Intel(R) Xeon(R) CPU E5-4610 v2 @ 2.30GHz'
+  Error: Unknown column 'deviceprocessors_id' in 'WHERE'
+  Backtrace :
+  src/DBmysql.php:348                                DBmysql->doQuery()
+  ...injection/inc/commoninjectionlib.class.php:1965 
+  ...injection/inc/commoninjectionlib.class.php:1509 PluginDatainjectionCommonInjectionLib->dataAlreadyInDB()
+  ...tainjection/inc/computerinjection.class.php:104 PluginDatainjectionCommonInjectionLib->processAddOrUpdate()
+  marketplace/datainjection/inc/engine.class.php:154 PluginDatainjectionComputerInjection->addOrUpdateObject()
+  ...datainjection/inc/clientinjection.class.php:276 PluginDatainjectionEngine->injectLine()
+  ...datainjection/inc/clientinjection.class.php:226 PluginDatainjectionClientInjection::processInjection()
+  ...datainjection/front/clientinjection.form.php:45 PluginDatainjectionClientInjection::showInjectionForm()
+  {"user":"2@glpi-test"} 
+[2025-06-23 15:47:30] glpisqllog.ERROR: DBmysql::doQuery() in /var/www/html/glpi/src/DBmysql.php line 395
+  *** MySQL query error:
+  SQL: SELECT *
+                    FROM `glpi_computers` WHERE 1  AND ( `glpi_computers`.`entities_id` = '0'  )   AND `is_deleted` = '0'  AND `is_template` = '0'  AND `name`='Computer2' AND `states_id`='1' AND `manufacturers_id`='1' AND `serial`='897654' AND `computertypes_id`='1' AND `computermodels_id`='1' AND `locations_id`='4' AND `deviceprocessors_id`='Intel(R) Xeon(R) CPU E5-4610 v2 @ 2.30GHz'
+  Error: Unknown column 'deviceprocessors_id' in 'WHERE'
+  Backtrace :
+  src/DBmysql.php:348                                DBmysql->doQuery()
+  ...injection/inc/commoninjectionlib.class.php:1965 
+  ...injection/inc/commoninjectionlib.class.php:1509 PluginDatainjectionCommonInjectionLib->dataAlreadyInDB()
+  ...tainjection/inc/computerinjection.class.php:104 PluginDatainjectionCommonInjectionLib->processAddOrUpdate()
+  marketplace/datainjection/inc/engine.class.php:154 PluginDatainjectionComputerInjection->addOrUpdateObject()
+  ...datainjection/inc/clientinjection.class.php:276 PluginDatainjectionEngine->injectLine()
+  ...datainjection/inc/clientinjection.class.php:226 PluginDatainjectionClientInjection::processInjection()
+  ...datainjection/front/clientinjection.form.php:45 PluginDatainjectionClientInjection::showInjectionForm()
+  {"user":"2@glpi-test","mem_usage":"0.104\", 3.11Mio)"} 
+[2025-06-23 15:48:32] glpisqllog.ERROR: DBmysql::doQuery() in /var/www/html/glpi/src/DBmysql.php line 395
+  *** MySQL query error:
+  SQL: SELECT *
+                    FROM `glpi_computers` WHERE 1  AND ( `glpi_computers`.`entities_id` = '0'  )   AND `is_deleted` = '0'  AND `is_template` = '0'  AND `name`='Computer1' AND `states_id`='1' AND `manufacturers_id`='18' AND `serial`='123456' AND `computertypes_id`='5' AND `computermodels_id`='2' AND `locations_id`='1' AND `deviceprocessors_id`='Intel(R) Xeon(R) CPU E5-4610 v2 @ 2.30GHz'
+  Error: Unknown column 'deviceprocessors_id' in 'WHERE'
+  Backtrace :
+  src/DBmysql.php:348                                DBmysql->doQuery()
+  ...injection/inc/commoninjectionlib.class.php:1965 
+  ...injection/inc/commoninjectionlib.class.php:1509 PluginDatainjectionCommonInjectionLib->dataAlreadyInDB()
+  ...tainjection/inc/computerinjection.class.php:104 PluginDatainjectionCommonInjectionLib->processAddOrUpdate()
+  marketplace/datainjection/inc/engine.class.php:154 PluginDatainjectionComputerInjection->addOrUpdateObject()
+  ...datainjection/inc/clientinjection.class.php:276 PluginDatainjectionEngine->injectLine()
+  ...datainjection/inc/clientinjection.class.php:226 PluginDatainjectionClientInjection::processInjection()
+  ...datainjection/front/clientinjection.form.php:45 PluginDatainjectionClientInjection::showInjectionForm()
+  {"user":"2@glpi-test"} 
+[2025-06-23 15:48:33] glpisqllog.ERROR: DBmysql::doQuery() in /var/www/html/glpi/src/DBmysql.php line 395
+  *** MySQL query error:
+  SQL: SELECT *
+                    FROM `glpi_computers` WHERE 1  AND ( `glpi_computers`.`entities_id` = '0'  )   AND `is_deleted` = '0'  AND `is_template` = '0'  AND `name`='Computer2' AND `states_id`='1' AND `manufacturers_id`='1' AND `serial`='897654' AND `computertypes_id`='1' AND `computermodels_id`='1' AND `locations_id`='4' AND `deviceprocessors_id`='Intel(R) Xeon(R) CPU E5-4610 v2 @ 2.30GHz'
+  Error: Unknown column 'deviceprocessors_id' in 'WHERE'
+  Backtrace :
+  src/DBmysql.php:348                                DBmysql->doQuery()
+  ...injection/inc/commoninjectionlib.class.php:1965 
+  ...injection/inc/commoninjectionlib.class.php:1509 PluginDatainjectionCommonInjectionLib->dataAlreadyInDB()
+  ...tainjection/inc/computerinjection.class.php:104 PluginDatainjectionCommonInjectionLib->processAddOrUpdate()
+  marketplace/datainjection/inc/engine.class.php:154 PluginDatainjectionComputerInjection->addOrUpdateObject()
+  ...datainjection/inc/clientinjection.class.php:276 PluginDatainjectionEngine->injectLine()
+  ...datainjection/inc/clientinjection.class.php:226 PluginDatainjectionClientInjection::processInjection()
+  ...datainjection/front/clientinjection.form.php:45 PluginDatainjectionClientInjection::showInjectionForm()
+  {"user":"2@glpi-test","mem_usage":"0.100\", 3.12Mio)"} 
+[2025-06-23 15:56:53] glpisqllog.ERROR: DBmysql::doQuery() in /var/www/html/glpi/src/DBmysql.php line 395
+  *** MySQL query error:
+  SQL: SELECT *
+                    FROM `glpi_computers` WHERE 1  AND ( `glpi_computers`.`entities_id` = '0'  )   AND `is_deleted` = '0'  AND `is_template` = '0'  AND `name`='maqsood' AND `states_id`='2' AND `manufacturers_id`='15' AND `serial`='23456' AND `computertypes_id`='6' AND `computermodels_id`='4' AND `locations_id`='5' AND `deviceprocessors_id`='Amd ryzen'
+  Error: Unknown column 'deviceprocessors_id' in 'WHERE'
+  Backtrace :
+  src/DBmysql.php:348                                DBmysql->doQuery()
+  ...injection/inc/commoninjectionlib.class.php:1965 
+  ...injection/inc/commoninjectionlib.class.php:1509 PluginDatainjectionCommonInjectionLib->dataAlreadyInDB()
+  ...tainjection/inc/computerinjection.class.php:104 PluginDatainjectionCommonInjectionLib->processAddOrUpdate()
+  marketplace/datainjection/inc/engine.class.php:154 PluginDatainjectionComputerInjection->addOrUpdateObject()
+  ...datainjection/inc/clientinjection.class.php:276 PluginDatainjectionEngine->injectLine()
+  ...datainjection/inc/clientinjection.class.php:226 PluginDatainjectionClientInjection::processInjection()
+  ...datainjection/front/clientinjection.form.php:45 PluginDatainjectionClientInjection::showInjectionForm()
+  {"user":"2@glpi-test"} 
+[2025-06-23 15:58:27] glpisqllog.ERROR: DBmysql::doQuery() in /var/www/html/glpi/src/DBmysql.php line 395
+  *** MySQL query error:
+  SQL: SELECT *
+                    FROM `glpi_computers` WHERE 1  AND ( `glpi_computers`.`entities_id` = '0'  )   AND `is_deleted` = '0'  AND `is_template` = '0'  AND `name`='maqsood' AND `states_id`='3' AND `manufacturers_id`='15' AND `serial`='23456' AND `computertypes_id`='6' AND `computermodels_id`='4' AND `locations_id`='5' AND `deviceprocessors_id`='Amd ryzen'
+  Error: Unknown column 'deviceprocessors_id' in 'WHERE'
+  Backtrace :
+  src/DBmysql.php:348                                DBmysql->doQuery()
+  ...injection/inc/commoninjectionlib.class.php:1965 
+  ...injection/inc/commoninjectionlib.class.php:1509 PluginDatainjectionCommonInjectionLib->dataAlreadyInDB()
+  ...tainjection/inc/computerinjection.class.php:104 PluginDatainjectionCommonInjectionLib->processAddOrUpdate()
+  marketplace/datainjection/inc/engine.class.php:154 PluginDatainjectionComputerInjection->addOrUpdateObject()
+  ...datainjection/inc/clientinjection.class.php:276 PluginDatainjectionEngine->injectLine()
+  ...datainjection/inc/clientinjection.class.php:226 PluginDatainjectionClientInjection::processInjection()
+  ...datainjection/front/clientinjection.form.php:45 PluginDatainjectionClientInjection::showInjectionForm()
+  {"user":"2@glpi-test"} 
+[2025-06-23 16:00:51] glpisqllog.ERROR: DBmysql::doQuery() in /var/www/html/glpi/src/DBmysql.php line 395
+  *** MySQL query error:
+  SQL: SELECT *
+                    FROM `glpi_computers` WHERE 1  AND ( `glpi_computers`.`entities_id` = '0'  )   AND `is_deleted` = '0'  AND `is_template` = '0'  AND `name`='maqsood' AND `states_id`='3' AND `manufacturers_id`='15' AND `serial`='3423456' AND `computertypes_id`='6' AND `computermodels_id`='4' AND `locations_id`='5' AND `deviceprocessors_id`='Amd ryzen'
+  Error: Unknown column 'deviceprocessors_id' in 'WHERE'
+  Backtrace :
+  src/DBmysql.php:348                                DBmysql->doQuery()
+  ...injection/inc/commoninjectionlib.class.php:1965 
+  ...injection/inc/commoninjectionlib.class.php:1509 PluginDatainjectionCommonInjectionLib->dataAlreadyInDB()
+  ...tainjection/inc/computerinjection.class.php:104 PluginDatainjectionCommonInjectionLib->processAddOrUpdate()
+  marketplace/datainjection/inc/engine.class.php:154 PluginDatainjectionComputerInjection->addOrUpdateObject()
+  ...datainjection/inc/clientinjection.class.php:276 PluginDatainjectionEngine->injectLine()
+  ...datainjection/inc/clientinjection.class.php:226 PluginDatainjectionClientInjection::processInjection()
+  ...datainjection/front/clientinjection.form.php:45 PluginDatainjectionClientInjection::showInjectionForm()
+  {"user":"2@glpi-test"} 
+[2025-06-30 12:39:41] glpisqllog.ERROR: DBmysql::doQuery() in /var/www/html/glpi/src/DBmysql.php line 395
+  *** MySQL query error:
+  SQL: 
+    SELECT u.id AS userid, f.value AS end_date
+    FROM glpi_users u
+    JOIN glpi_plugin_fields_userfieldvalues f
+        ON f.items_id = u.id
+    WHERE f.plugin_fields_fields_id = 1001
+
+  Error: Table 'glpidb.glpi_plugin_fields_userfieldvalues' doesn't exist
+  Backtrace :
+  src/DBmysql.php:348                                DBmysql->doQuery()
+  /opt/subscription_check.php:22                     
+  {"user":"@glpi-test"} 
+[2025-06-30 12:40:50] glpisqllog.ERROR: DBmysql::doQuery() in /var/www/html/glpi/src/DBmysql.php line 395
+  *** MySQL query error:
+  SQL: 
+    SELECT u.id AS userid, f.value AS end_date
+    FROM glpi_users u
+    JOIN glpi_plugin_fields_userfieldvalues f
+        ON f.items_id = u.id
+    WHERE f.plugin_fields_fields_id = 4
+
+  Error: Table 'glpidb.glpi_plugin_fields_userfieldvalues' doesn't exist
+  Backtrace :
+  src/DBmysql.php:348                                DBmysql->doQuery()
+  /opt/subscription_check.php:22                     
+  {"user":"@glpi-test"} 
+[2025-06-30 12:47:01] glpisqllog.ERROR: DBmysql::doQuery() in /var/www/html/glpi/src/DBmysql.php line 395
+  *** MySQL query error:
+  SQL: 
+    SELECT f.items_id AS userid, f.value AS end_date
+    FROM glpi_plugin_fields_values f
+    WHERE f.plugin_fields_fields_id = 4
+
+  Error: Table 'glpidb.glpi_plugin_fields_values' doesn't exist
+  Backtrace :
+  src/DBmysql.php:348                                DBmysql->doQuery()
+  /opt/subscription_check.php:21                     
+  {"user":"@glpi-test"} 
+[2025-09-08 11:47:53] glpisqllog.ERROR: DBmysql::doQuery() in /var/www/html/glpi/src/DBmysql.php line 395
+  *** MySQL query error:
+  SQL: ALTER TABLE `glpi_plugin_mydashboard_userwidgets` DROP CONSTRAINT `glpi_plugin_mydashboard_userwidgets_ibfk_1`
+  Error: Can't DROP CONSTRAINT `glpi_plugin_mydashboard_userwidgets_ibfk_1`; check that it exists
+  Backtrace :
+  src/DBmysql.php:1076                               DBmysql->doQuery()
+  marketplace/mydashboard/hook.php:240               DBmysql->runFile()
+  src/Plugin.php:955                                 plugin_mydashboard_install()
+  :                                                  Plugin->install()
+  src/Marketplace/Controller.php:546                 call_user_func()
+  src/Marketplace/Controller.php:436                 Glpi\Marketplace\Controller->setPluginState()
+  src/Marketplace/Controller.php:179                 Glpi\Marketplace\Controller->installPlugin()
+  ajax/marketplace.php:75                            Glpi\Marketplace\Controller->downloadPlugin()
+  {"user":"2@glpi-test"} 
+[2025-09-08 11:51:19] glpisqllog.ERROR: DBmysql::doQuery() in /var/www/html/glpi/src/DBmysql.php line 395
+  *** MySQL query error:
+  SQL: INSERT INTO `glpi_plugin_mydashboard_customswidgets` (`name`, `comment`) VALUES ('test', '')
+  Error: Field 'content' doesn't have a default value
+  Backtrace :
+  src/DBmysql.php:1376                               DBmysql->doQuery()
+  src/CommonDBTM.php:730                             DBmysql->insert()
+  src/CommonDBTM.php:1356                            CommonDBTM->addToDB()
+  front/dropdown.common.form.php:62                  CommonDBTM->add()
+  ...ace/mydashboard/front/customswidget.form.php:30 include()
+  {"user":"2@glpi-test"} 
+[2025-09-18 07:09:49] glpisqllog.ERROR: DBmysql::doQuery() in /var/www/html/glpi/src/DBmysql.php line 395
+  *** MySQL query error:
+  SQL: SELECT items_id FROM `glpi_tickets_items` WHERE `tickets_id` = 121 AND `itemtype` = 'Computer'
+  Error: Table 'glpidb.glpi_tickets_items' doesn't exist
+  Backtrace :
+  src/DBmysql.php:348                                DBmysql->doQuery()
+  plugins/guacamole/inc/guacamole.class.php:264      
+  plugins/guacamole/inc/guacamole.class.php:27       PluginGuacamoleGuacamole::showGuacamoleForTicket()
+  src/CommonGLPI.php:694                             PluginGuacamoleGuacamole::displayTabContentForItem()
+  ajax/common.tabs.php:120                           CommonGLPI::displayStandardTab()
+  {"user":"2@glpi-test"} 
+[2025-09-18 07:16:35] glpisqllog.ERROR: DBmysql::doQuery() in /var/www/html/glpi/src/DBmysql.php line 395
+  *** MySQL query error:
+  SQL: SELECT items_id FROM `glpi_tickets_items` WHERE `tickets_id` = 121 AND `itemtype` = 'Computer'
+  Error: Table 'glpidb.glpi_tickets_items' doesn't exist
+  Backtrace :
+  src/DBmysql.php:348                                DBmysql->doQuery()
+  plugins/guacamole/inc/guacamole.class.php:264      
+  plugins/guacamole/inc/guacamole.class.php:27       PluginGuacamoleGuacamole::showGuacamoleForTicket()
+  src/CommonGLPI.php:694                             PluginGuacamoleGuacamole::displayTabContentForItem()
+  ajax/common.tabs.php:120                           CommonGLPI::displayStandardTab()
+  {"user":"2@glpi-test"} 
+[2025-09-18 07:18:37] glpisqllog.ERROR: DBmysql::doQuery() in /var/www/html/glpi/src/DBmysql.php line 395
+  *** MySQL query error:
+  SQL: SELECT items_id FROM `glpi_tickets_items` WHERE `tickets_id` = 121 AND `itemtype` = 'Computer'
+  Error: Table 'glpidb.glpi_tickets_items' doesn't exist
+  Backtrace :
+  src/DBmysql.php:348                                DBmysql->doQuery()
+  plugins/guacamole/inc/guacamole.class.php:264      
+  plugins/guacamole/inc/guacamole.class.php:27       PluginGuacamoleGuacamole::showGuacamoleForTicket()
+  src/CommonGLPI.php:694                             PluginGuacamoleGuacamole::displayTabContentForItem()
+  ajax/common.tabs.php:120                           CommonGLPI::displayStandardTab()
+  {"user":"2@glpi-test"} 
+[2025-12-29 19:04:29] glpisqllog.ERROR: DBmysql::doQuery() in /var/www/html/glpi/src/DBmysql.php line 395
+  *** MySQL query error:
+  SQL: INSERT INTO `glpi_tickets_users` (`tickets_id`, `users_id`, `type`, `alternative_email`) VALUES ('133', NULL, '2', '')
+  Error: Column 'users_id' cannot be null
+  Backtrace :
+  src/DBmysql.php:1376                               DBmysql->doQuery()
+  src/CommonDBTM.php:730                             DBmysql->insert()
+  src/CommonDBTM.php:1356                            CommonDBTM->addToDB()
+  marketplace/roundrobin/hook.php:145                CommonDBTM->add()
+  src/Plugin.php:1713                                plugin_roundrobin_hook_item_add_handler()
+  src/CommonDBTM.php:1404                            Plugin::doHook()
+  src/CommonITILRecurrent.php:612                    CommonDBTM->add()
+  src/CommonITILRecurrentCron.php:93                 CommonITILRecurrent->createItem()
+  src/CronTask.php:1027                              CommonITILRecurrentCron::cronRecurrentItems()
+  front/cron.php:67                                  CronTask::launch()
+  {"user":"@Ghouse-glpi-3"} 
+[2026-02-18 08:19:52] glpisqllog.ERROR: DBmysql::doQuery() in /var/www/html/glpi/src/DBmysql.php line 395
+  *** MySQL query error:
+  SQL: INSERT INTO `glpi_tickets_users` (`tickets_id`, `users_id`, `type`, `alternative_email`) VALUES ('134', NULL, '2', '')
+  Error: Column 'users_id' cannot be null
+  Backtrace :
+  src/DBmysql.php:1376                               DBmysql->doQuery()
+  src/CommonDBTM.php:730                             DBmysql->insert()
+  src/CommonDBTM.php:1356                            CommonDBTM->addToDB()
+  marketplace/roundrobin/hook.php:145                CommonDBTM->add()
+  src/Plugin.php:1713                                plugin_roundrobin_hook_item_add_handler()
+  src/CommonDBTM.php:1404                            Plugin::doHook()
+  front/ticket.form.php:80                           CommonDBTM->add()
+  {"user":"2@Ghouse-glpi-3"} 
+[2026-02-19 07:19:52] glpisqllog.ERROR: DBmysql::doQuery() in /var/www/html/glpi/src/DBmysql.php line 395
+  *** MySQL query error:
+  SQL: INSERT INTO `glpi_tickets_users` (`tickets_id`, `users_id`, `type`, `alternative_email`) VALUES ('135', NULL, '2', '')
+  Error: Column 'users_id' cannot be null
+  Backtrace :
+  src/DBmysql.php:1376                               DBmysql->doQuery()
+  src/CommonDBTM.php:730                             DBmysql->insert()
+  src/CommonDBTM.php:1356                            CommonDBTM->addToDB()
+  marketplace/roundrobin/hook.php:145                CommonDBTM->add()
+  src/Plugin.php:1713                                plugin_roundrobin_hook_item_add_handler()
+  src/CommonDBTM.php:1404                            Plugin::doHook()
+  front/ticket.form.php:80                           CommonDBTM->add()
+  {"user":"2@Ghouse-glpi10-3"} 

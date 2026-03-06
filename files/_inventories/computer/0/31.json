@@ -1,0 +1,2050 @@
+{
+    "action": "inventory",
+    "content": {
+        "accesslog": {
+            "logdate": "2025-11-11 11:09:39"
+        },
+        "bios": {
+            "bdate": "2014-04-01",
+            "bmanufacturer": "SeaBIOS",
+            "bversion": "rel-1.16.1-0-g3208b098f51a-prebuilt.qemu.org",
+            "smanufacturer": "QEMU",
+            "smodel": "Standard PC (i440FX + PIIX, 1996)"
+        },
+        "databases_services": [
+            {
+                "databases": [
+                    {
+                        "creation_date": "2025-11-11 11:09:39",
+                        "is_active": true,
+                        "name": "information_schema",
+                        "size": 0,
+                        "update_date": "2025-11-11 11:09:39"
+                    },
+                    {
+                        "creation_date": "2023-06-21 10:19:58",
+                        "is_active": true,
+                        "name": "mysql",
+                        "size": 3,
+                        "update_date": "2025-11-11 11:09:33"
+                    },
+                    {
+                        "is_active": true,
+                        "name": "performance_schema",
+                        "size": 0
+                    },
+                    {
+                        "creation_date": "2023-06-21 10:20:04",
+                        "is_active": true,
+                        "name": "sys",
+                        "size": 0,
+                        "update_date": "2023-06-21 10:20:04"
+                    },
+                    {
+                        "creation_date": "2023-06-21 10:39:42",
+                        "is_active": true,
+                        "name": "zabbixdb",
+                        "size": 4882,
+                        "update_date": "2025-11-11 11:09:39"
+                    }
+                ],
+                "is_active": true,
+                "last_boot_date": "2025-11-07 11:48:58",
+                "manufacturer": "MariaDB",
+                "name": "MariaDB",
+                "port": 3306,
+                "size": 4886,
+                "type": "mysql",
+                "version": "10.6.14"
+            },
+            {
+                "databases": [
+                    {
+                        "creation_date": "2025-10-10 19:59:07",
+                        "is_active": true,
+                        "name": "postgres",
+                        "size": 8,
+                        "update_date": "2025-11-10 11:50:17"
+                    },
+                    {
+                        "creation_date": "2025-10-10 20:03:02",
+                        "is_active": true,
+                        "name": "mydatabase",
+                        "size": 7,
+                        "update_date": "2025-11-07 11:49:00"
+                    },
+                    {
+                        "creation_date": "2025-10-10 19:59:06",
+                        "is_active": true,
+                        "name": "template1",
+                        "size": 7,
+                        "update_date": "2025-11-07 11:48:59"
+                    },
+                    {
+                        "creation_date": "2025-10-10 19:59:07",
+                        "is_active": true,
+                        "name": "template0",
+                        "size": 7,
+                        "update_date": "2025-10-10 19:59:07"
+                    }
+                ],
+                "is_active": true,
+                "last_boot_date": "2025-11-07 11:48:59",
+                "manufacturer": "PostgreSQL",
+                "name": "PostgreSQL",
+                "port": 5432,
+                "size": 29,
+                "type": "postgresql",
+                "version": "15.14"
+            }
+        ],
+        "drives": [
+            {
+                "filesystem": "xfs",
+                "free": 3552,
+                "serial": "d2a52028-248b-4d7b-ac87-496619702391",
+                "total": 17394,
+                "type": "\/",
+                "volumn": "\/dev\/mapper\/ol-root"
+            },
+            {
+                "filesystem": "xfs",
+                "free": 640,
+                "serial": "e2f5f66e-6f4a-4b44-a6f0-d973fd0c5f3e",
+                "total": 1014,
+                "type": "\/boot",
+                "volumn": "\/dev\/sda1"
+            }
+        ],
+        "hardware": {
+            "chassis_type": "Other",
+            "datelastloggeduser": "Fri Nov 7 11:49",
+            "defaultgateway": "172.16.192.1",
+            "dns": "172.16.0.2",
+            "lastloggeduser": "root",
+            "memory": 3629,
+            "name": "glpi",
+            "swap": 2047,
+            "uuid": "cd507e62-3bd5-4371-b9e9-9914bf89a9c7",
+            "vmsystem": "QEMU"
+        },
+        "processes": [
+            {
+                "cmd": "\/usr\/lib\/systemd\/systemd --switched-root --system --deserialize 17",
+                "cpuusage": "0.0",
+                "mem": "0.2",
+                "pid": 1,
+                "started": "2025-11-07 11:48:00",
+                "tty": "?",
+                "user": "root",
+                "virtualmemory": 172956
+            },
+            {
+                "cmd": "[kthreadd]",
+                "cpuusage": "0.0",
+                "mem": "0.0",
+                "pid": 2,
+                "started": "2025-11-07 11:48:00",
+                "tty": "?",
+                "user": "root",
+                "virtualmemory": 0
+            },
+            {
+                "cmd": "[rcu_gp]",
+                "cpuusage": "0.0",
+                "mem": "0.0",
+                "pid": 3,
+                "started": "2025-11-07 11:48:00",
+                "tty": "?",
+                "user": "root",
+                "virtualmemory": 0
+            },
+            {
+                "cmd": "[rcu_par_gp]",
+                "cpuusage": "0.0",
+                "mem": "0.0",
+                "pid": 4,
+                "started": "2025-11-07 11:48:00",
+                "tty": "?",
+                "user": "root",
+                "virtualmemory": 0
+            },
+            {
+                "cmd": "[kworker\/0:0H-events_highpri]",
+                "cpuusage": "0.0",
+                "mem": "0.0",
+                "pid": 6,
+                "started": "2025-11-07 11:48:00",
+                "tty": "?",
+                "user": "root",
+                "virtualmemory": 0
+            },
+            {
+                "cmd": "[kworker\/0:1H-kblockd]",
+                "cpuusage": "0.0",
+                "mem": "0.0",
+                "pid": 8,
+                "started": "2025-11-07 11:48:00",
+                "tty": "?",
+                "user": "root",
+                "virtualmemory": 0
+            },
+            {
+                "cmd": "[mm_percpu_wq]",
+                "cpuusage": "0.0",
+                "mem": "0.0",
+                "pid": 9,
+                "started": "2025-11-07 11:48:00",
+                "tty": "?",
+                "user": "root",
+                "virtualmemory": 0
+            },
+            {
+                "cmd": "[ksoftirqd\/0]",
+                "cpuusage": "0.0",
+                "mem": "0.0",
+                "pid": 10,
+                "started": "2025-11-07 11:48:00",
+                "tty": "?",
+                "user": "root",
+                "virtualmemory": 0
+            },
+            {
+                "cmd": "[rcu_sched]",
+                "cpuusage": "0.0",
+                "mem": "0.0",
+                "pid": 11,
+                "started": "2025-11-07 11:48:00",
+                "tty": "?",
+                "user": "root",
+                "virtualmemory": 0
+            },
+            {
+                "cmd": "[migration\/0]",
+                "cpuusage": "0.0",
+                "mem": "0.0",
+                "pid": 12,
+                "started": "2025-11-07 11:48:00",
+                "tty": "?",
+                "user": "root",
+                "virtualmemory": 0
+            },
+            {
+                "cmd": "[cpuhp\/0]",
+                "cpuusage": "0.0",
+                "mem": "0.0",
+                "pid": 14,
+                "started": "2025-11-07 11:48:00",
+                "tty": "?",
+                "user": "root",
+                "virtualmemory": 0
+            },
+            {
+                "cmd": "[cpuhp\/1]",
+                "cpuusage": "0.0",
+                "mem": "0.0",
+                "pid": 15,
+                "started": "2025-11-07 11:48:00",
+                "tty": "?",
+                "user": "root",
+                "virtualmemory": 0
+            },
+            {
+                "cmd": "[migration\/1]",
+                "cpuusage": "0.0",
+                "mem": "0.0",
+                "pid": 16,
+                "started": "2025-11-07 11:48:00",
+                "tty": "?",
+                "user": "root",
+                "virtualmemory": 0
+            },
+            {
+                "cmd": "[ksoftirqd\/1]",
+                "cpuusage": "0.0",
+                "mem": "0.0",
+                "pid": 17,
+                "started": "2025-11-07 11:48:00",
+                "tty": "?",
+                "user": "root",
+                "virtualmemory": 0
+            },
+            {
+                "cmd": "[kworker\/1:0H-events_highpri]",
+                "cpuusage": "0.0",
+                "mem": "0.0",
+                "pid": 19,
+                "started": "2025-11-07 11:48:00",
+                "tty": "?",
+                "user": "root",
+                "virtualmemory": 0
+            },
+            {
+                "cmd": "[kdevtmpfs]",
+                "cpuusage": "0.0",
+                "mem": "0.0",
+                "pid": 22,
+                "started": "2025-11-07 11:48:00",
+                "tty": "?",
+                "user": "root",
+                "virtualmemory": 0
+            },
+            {
+                "cmd": "[netns]",
+                "cpuusage": "0.0",
+                "mem": "0.0",
+                "pid": 23,
+                "started": "2025-11-07 11:48:00",
+                "tty": "?",
+                "user": "root",
+                "virtualmemory": 0
+            },
+            {
+                "cmd": "[kauditd]",
+                "cpuusage": "0.0",
+                "mem": "0.0",
+                "pid": 24,
+                "started": "2025-11-07 11:48:00",
+                "tty": "?",
+                "user": "root",
+                "virtualmemory": 0
+            },
+            {
+                "cmd": "[khungtaskd]",
+                "cpuusage": "0.0",
+                "mem": "0.0",
+                "pid": 26,
+                "started": "2025-11-07 11:48:00",
+                "tty": "?",
+                "user": "root",
+                "virtualmemory": 0
+            },
+            {
+                "cmd": "[oom_reaper]",
+                "cpuusage": "0.0",
+                "mem": "0.0",
+                "pid": 27,
+                "started": "2025-11-07 11:48:00",
+                "tty": "?",
+                "user": "root",
+                "virtualmemory": 0
+            },
+            {
+                "cmd": "[writeback]",
+                "cpuusage": "0.0",
+                "mem": "0.0",
+                "pid": 28,
+                "started": "2025-11-07 11:48:00",
+                "tty": "?",
+                "user": "root",
+                "virtualmemory": 0
+            },
+            {
+                "cmd": "[kcompactd0]",
+                "cpuusage": "0.0",
+                "mem": "0.0",
+                "pid": 29,
+                "started": "2025-11-07 11:48:00",
+                "tty": "?",
+                "user": "root",
+                "virtualmemory": 0
+            },
+            {
+                "cmd": "[ksmd]",
+                "cpuusage": "0.0",
+                "mem": "0.0",
+                "pid": 30,
+                "started": "2025-11-07 11:48:00",
+                "tty": "?",
+                "user": "root",
+                "virtualmemory": 0
+            },
+            {
+                "cmd": "[khugepaged]",
+                "cpuusage": "0.0",
+                "mem": "0.0",
+                "pid": 31,
+                "started": "2025-11-07 11:48:00",
+                "tty": "?",
+                "user": "root",
+                "virtualmemory": 0
+            },
+            {
+                "cmd": "[kintegrityd]",
+                "cpuusage": "0.0",
+                "mem": "0.0",
+                "pid": 85,
+                "started": "2025-11-07 11:48:00",
+                "tty": "?",
+                "user": "root",
+                "virtualmemory": 0
+            },
+            {
+                "cmd": "[kblockd]",
+                "cpuusage": "0.0",
+                "mem": "0.0",
+                "pid": 86,
+                "started": "2025-11-07 11:48:00",
+                "tty": "?",
+                "user": "root",
+                "virtualmemory": 0
+            },
+            {
+                "cmd": "[blkcg_punt_bio]",
+                "cpuusage": "0.0",
+                "mem": "0.0",
+                "pid": 87,
+                "started": "2025-11-07 11:48:00",
+                "tty": "?",
+                "user": "root",
+                "virtualmemory": 0
+            },
+            {
+                "cmd": "[tpm_dev_wq]",
+                "cpuusage": "0.0",
+                "mem": "0.0",
+                "pid": 88,
+                "started": "2025-11-07 11:48:00",
+                "tty": "?",
+                "user": "root",
+                "virtualmemory": 0
+            },
+            {
+                "cmd": "[md]",
+                "cpuusage": "0.0",
+                "mem": "0.0",
+                "pid": 89,
+                "started": "2025-11-07 11:48:00",
+                "tty": "?",
+                "user": "root",
+                "virtualmemory": 0
+            },
+            {
+                "cmd": "[edac-poller]",
+                "cpuusage": "0.0",
+                "mem": "0.0",
+                "pid": 90,
+                "started": "2025-11-07 11:48:00",
+                "tty": "?",
+                "user": "root",
+                "virtualmemory": 0
+            },
+            {
+                "cmd": "[devfreq_wq]",
+                "cpuusage": "0.0",
+                "mem": "0.0",
+                "pid": 91,
+                "started": "2025-11-07 11:48:00",
+                "tty": "?",
+                "user": "root",
+                "virtualmemory": 0
+            },
+            {
+                "cmd": "[watchdogd]",
+                "cpuusage": "0.0",
+                "mem": "0.0",
+                "pid": 92,
+                "started": "2025-11-07 11:48:00",
+                "tty": "?",
+                "user": "root",
+                "virtualmemory": 0
+            },
+            {
+                "cmd": "[kswapd0:0]",
+                "cpuusage": "0.0",
+                "mem": "0.0",
+                "pid": 95,
+                "started": "2025-11-07 11:48:00",
+                "tty": "?",
+                "user": "root",
+                "virtualmemory": 0
+            },
+            {
+                "cmd": "[kthrotld]",
+                "cpuusage": "0.0",
+                "mem": "0.0",
+                "pid": 97,
+                "started": "2025-11-07 11:48:00",
+                "tty": "?",
+                "user": "root",
+                "virtualmemory": 0
+            },
+            {
+                "cmd": "[acpi_thermal_pm]",
+                "cpuusage": "0.0",
+                "mem": "0.0",
+                "pid": 98,
+                "started": "2025-11-07 11:48:00",
+                "tty": "?",
+                "user": "root",
+                "virtualmemory": 0
+            },
+            {
+                "cmd": "[kmpath_rdacd]",
+                "cpuusage": "0.0",
+                "mem": "0.0",
+                "pid": 99,
+                "started": "2025-11-07 11:48:00",
+                "tty": "?",
+                "user": "root",
+                "virtualmemory": 0
+            },
+            {
+                "cmd": "[kaluad]",
+                "cpuusage": "0.0",
+                "mem": "0.0",
+                "pid": 100,
+                "started": "2025-11-07 11:48:00",
+                "tty": "?",
+                "user": "root",
+                "virtualmemory": 0
+            },
+            {
+                "cmd": "[kworker\/1:1H-events_highpri]",
+                "cpuusage": "0.0",
+                "mem": "0.0",
+                "pid": 101,
+                "started": "2025-11-07 11:48:00",
+                "tty": "?",
+                "user": "root",
+                "virtualmemory": 0
+            },
+            {
+                "cmd": "[bch_btree_io]",
+                "cpuusage": "0.0",
+                "mem": "0.0",
+                "pid": 102,
+                "started": "2025-11-07 11:48:00",
+                "tty": "?",
+                "user": "root",
+                "virtualmemory": 0
+            },
+            {
+                "cmd": "[bcache]",
+                "cpuusage": "0.0",
+                "mem": "0.0",
+                "pid": 103,
+                "started": "2025-11-07 11:48:00",
+                "tty": "?",
+                "user": "root",
+                "virtualmemory": 0
+            },
+            {
+                "cmd": "[bch_journal]",
+                "cpuusage": "0.0",
+                "mem": "0.0",
+                "pid": 104,
+                "started": "2025-11-07 11:48:00",
+                "tty": "?",
+                "user": "root",
+                "virtualmemory": 0
+            },
+            {
+                "cmd": "[ipv6_addrconf]",
+                "cpuusage": "0.0",
+                "mem": "0.0",
+                "pid": 105,
+                "started": "2025-11-07 11:48:00",
+                "tty": "?",
+                "user": "root",
+                "virtualmemory": 0
+            },
+            {
+                "cmd": "[dsa_ordered]",
+                "cpuusage": "0.0",
+                "mem": "0.0",
+                "pid": 106,
+                "started": "2025-11-07 11:48:00",
+                "tty": "?",
+                "user": "root",
+                "virtualmemory": 0
+            },
+            {
+                "cmd": "[kstrp]",
+                "cpuusage": "0.0",
+                "mem": "0.0",
+                "pid": 107,
+                "started": "2025-11-07 11:48:00",
+                "tty": "?",
+                "user": "root",
+                "virtualmemory": 0
+            },
+            {
+                "cmd": "[kworker\/u5:0]",
+                "cpuusage": "0.0",
+                "mem": "0.0",
+                "pid": 112,
+                "started": "2025-11-07 11:48:00",
+                "tty": "?",
+                "user": "root",
+                "virtualmemory": 0
+            },
+            {
+                "cmd": "[charger_manager]",
+                "cpuusage": "0.0",
+                "mem": "0.0",
+                "pid": 121,
+                "started": "2025-11-07 11:48:00",
+                "tty": "?",
+                "user": "root",
+                "virtualmemory": 0
+            },
+            {
+                "cmd": "[ata_sff]",
+                "cpuusage": "0.0",
+                "mem": "0.0",
+                "pid": 342,
+                "started": "2025-11-07 11:48:00",
+                "tty": "?",
+                "user": "root",
+                "virtualmemory": 0
+            },
+            {
+                "cmd": "[scsi_eh_0]",
+                "cpuusage": "0.0",
+                "mem": "0.0",
+                "pid": 343,
+                "started": "2025-11-07 11:48:00",
+                "tty": "?",
+                "user": "root",
+                "virtualmemory": 0
+            },
+            {
+                "cmd": "[scsi_tmf_0]",
+                "cpuusage": "0.0",
+                "mem": "0.0",
+                "pid": 344,
+                "started": "2025-11-07 11:48:00",
+                "tty": "?",
+                "user": "root",
+                "virtualmemory": 0
+            },
+            {
+                "cmd": "[scsi_eh_1]",
+                "cpuusage": "0.0",
+                "mem": "0.0",
+                "pid": 345,
+                "started": "2025-11-07 11:48:00",
+                "tty": "?",
+                "user": "root",
+                "virtualmemory": 0
+            },
+            {
+                "cmd": "[scsi_tmf_1]",
+                "cpuusage": "0.0",
+                "mem": "0.0",
+                "pid": 346,
+                "started": "2025-11-07 11:48:00",
+                "tty": "?",
+                "user": "root",
+                "virtualmemory": 0
+            },
+            {
+                "cmd": "[scsi_eh_2]",
+                "cpuusage": "0.0",
+                "mem": "0.0",
+                "pid": 354,
+                "started": "2025-11-07 11:48:00",
+                "tty": "?",
+                "user": "root",
+                "virtualmemory": 0
+            },
+            {
+                "cmd": "[scsi_tmf_2]",
+                "cpuusage": "0.0",
+                "mem": "0.0",
+                "pid": 355,
+                "started": "2025-11-07 11:48:00",
+                "tty": "?",
+                "user": "root",
+                "virtualmemory": 0
+            },
+            {
+                "cmd": "[ttm_swap]",
+                "cpuusage": "0.0",
+                "mem": "0.0",
+                "pid": 356,
+                "started": "2025-11-07 11:48:00",
+                "tty": "?",
+                "user": "root",
+                "virtualmemory": 0
+            },
+            {
+                "cmd": "[kdmflush]",
+                "cpuusage": "0.0",
+                "mem": "0.0",
+                "pid": 430,
+                "started": "2025-11-07 11:48:00",
+                "tty": "?",
+                "user": "root",
+                "virtualmemory": 0
+            },
+            {
+                "cmd": "[kdmflush]",
+                "cpuusage": "0.0",
+                "mem": "0.0",
+                "pid": 437,
+                "started": "2025-11-07 11:48:00",
+                "tty": "?",
+                "user": "root",
+                "virtualmemory": 0
+            },
+            {
+                "cmd": "[xfsalloc]",
+                "cpuusage": "0.0",
+                "mem": "0.0",
+                "pid": 462,
+                "started": "2025-11-07 11:48:00",
+                "tty": "?",
+                "user": "root",
+                "virtualmemory": 0
+            },
+            {
+                "cmd": "[xfs_mru_cache]",
+                "cpuusage": "0.0",
+                "mem": "0.0",
+                "pid": 463,
+                "started": "2025-11-07 11:48:00",
+                "tty": "?",
+                "user": "root",
+                "virtualmemory": 0
+            },
+            {
+                "cmd": "[xfs-buf\/dm-0]",
+                "cpuusage": "0.0",
+                "mem": "0.0",
+                "pid": 465,
+                "started": "2025-11-07 11:48:00",
+                "tty": "?",
+                "user": "root",
+                "virtualmemory": 0
+            },
+            {
+                "cmd": "[xfs-conv\/dm-0]",
+                "cpuusage": "0.0",
+                "mem": "0.0",
+                "pid": 466,
+                "started": "2025-11-07 11:48:00",
+                "tty": "?",
+                "user": "root",
+                "virtualmemory": 0
+            },
+            {
+                "cmd": "[xfs-cil\/dm-0]",
+                "cpuusage": "0.0",
+                "mem": "0.0",
+                "pid": 467,
+                "started": "2025-11-07 11:48:00",
+                "tty": "?",
+                "user": "root",
+                "virtualmemory": 0
+            },
+            {
+                "cmd": "[xfs-reclaim\/dm-]",
+                "cpuusage": "0.0",
+                "mem": "0.0",
+                "pid": 468,
+                "started": "2025-11-07 11:48:00",
+                "tty": "?",
+                "user": "root",
+                "virtualmemory": 0
+            },
+            {
+                "cmd": "[xfs-eofblocks\/d]",
+                "cpuusage": "0.0",
+                "mem": "0.0",
+                "pid": 469,
+                "started": "2025-11-07 11:48:00",
+                "tty": "?",
+                "user": "root",
+                "virtualmemory": 0
+            },
+            {
+                "cmd": "[xfs-log\/dm-0]",
+                "cpuusage": "0.0",
+                "mem": "0.0",
+                "pid": 470,
+                "started": "2025-11-07 11:48:00",
+                "tty": "?",
+                "user": "root",
+                "virtualmemory": 0
+            },
+            {
+                "cmd": "[xfsaild\/dm-0]",
+                "cpuusage": "0.0",
+                "mem": "0.0",
+                "pid": 471,
+                "started": "2025-11-07 11:48:00",
+                "tty": "?",
+                "user": "root",
+                "virtualmemory": 0
+            },
+            {
+                "cmd": "\/usr\/lib\/systemd\/systemd-journald",
+                "cpuusage": "0.0",
+                "mem": "0.3",
+                "pid": 563,
+                "started": "2025-11-07 11:48:00",
+                "tty": "?",
+                "user": "root",
+                "virtualmemory": 89652
+            },
+            {
+                "cmd": "[xfs-buf\/sda1]",
+                "cpuusage": "0.0",
+                "mem": "0.0",
+                "pid": 604,
+                "started": "2025-11-07 11:48:00",
+                "tty": "?",
+                "user": "root",
+                "virtualmemory": 0
+            },
+            {
+                "cmd": "[xfs-conv\/sda1]",
+                "cpuusage": "0.0",
+                "mem": "0.0",
+                "pid": 605,
+                "started": "2025-11-07 11:48:00",
+                "tty": "?",
+                "user": "root",
+                "virtualmemory": 0
+            },
+            {
+                "cmd": "[xfs-cil\/sda1]",
+                "cpuusage": "0.0",
+                "mem": "0.0",
+                "pid": 607,
+                "started": "2025-11-07 11:48:00",
+                "tty": "?",
+                "user": "root",
+                "virtualmemory": 0
+            },
+            {
+                "cmd": "[xfs-reclaim\/sda]",
+                "cpuusage": "0.0",
+                "mem": "0.0",
+                "pid": 608,
+                "started": "2025-11-07 11:48:00",
+                "tty": "?",
+                "user": "root",
+                "virtualmemory": 0
+            },
+            {
+                "cmd": "[xfs-eofblocks\/s]",
+                "cpuusage": "0.0",
+                "mem": "0.0",
+                "pid": 610,
+                "started": "2025-11-07 11:48:00",
+                "tty": "?",
+                "user": "root",
+                "virtualmemory": 0
+            },
+            {
+                "cmd": "[xfs-log\/sda1]",
+                "cpuusage": "0.0",
+                "mem": "0.0",
+                "pid": 612,
+                "started": "2025-11-07 11:48:00",
+                "tty": "?",
+                "user": "root",
+                "virtualmemory": 0
+            },
+            {
+                "cmd": "[xfsaild\/sda1]",
+                "cpuusage": "0.0",
+                "mem": "0.0",
+                "pid": 613,
+                "started": "2025-11-07 11:48:00",
+                "tty": "?",
+                "user": "root",
+                "virtualmemory": 0
+            },
+            {
+                "cmd": "\/usr\/lib\/systemd\/systemd-udevd",
+                "cpuusage": "0.0",
+                "mem": "0.2",
+                "pid": 617,
+                "started": "2025-11-07 11:48:00",
+                "tty": "?",
+                "user": "root",
+                "virtualmemory": 96904
+            },
+            {
+                "cmd": "\/sbin\/auditd",
+                "cpuusage": "0.0",
+                "mem": "0.0",
+                "pid": 659,
+                "started": "2025-11-07 11:48:00",
+                "tty": "?",
+                "user": "root",
+                "virtualmemory": 57100
+            },
+            {
+                "cmd": "\/usr\/lib\/systemd\/systemd-logind",
+                "cpuusage": "0.0",
+                "mem": "0.2",
+                "pid": 691,
+                "started": "2025-11-07 11:48:00",
+                "tty": "?",
+                "user": "root",
+                "virtualmemory": 81568
+            },
+            {
+                "cmd": "\/usr\/sbin\/irqbalance --foreground",
+                "cpuusage": "0.0",
+                "mem": "0.1",
+                "pid": 692,
+                "started": "2025-11-07 11:48:00",
+                "tty": "?",
+                "user": "root",
+                "virtualmemory": 124904
+            },
+            {
+                "cmd": "\/usr\/bin\/dbus-daemon --system --address=systemd: --nofork --nopidfile --systemd-activation --syslog-only",
+                "cpuusage": "0.0",
+                "mem": "0.1",
+                "pid": 697,
+                "started": "2025-11-07 11:48:00",
+                "tty": "?",
+                "user": "dbus",
+                "virtualmemory": 56480
+            },
+            {
+                "cmd": "\/usr\/sbin\/NetworkManager --no-daemon",
+                "cpuusage": "0.1",
+                "mem": "0.4",
+                "pid": 699,
+                "started": "2025-11-07 11:48:00",
+                "tty": "?",
+                "user": "root",
+                "virtualmemory": 380692
+            },
+            {
+                "cmd": "\/usr\/sbin\/chronyd",
+                "cpuusage": "0.0",
+                "mem": "0.1",
+                "pid": 706,
+                "started": "2025-11-07 11:48:00",
+                "tty": "?",
+                "user": "chrony",
+                "virtualmemory": 140056
+            },
+            {
+                "cmd": "\/usr\/local\/bin\/php-fpm_exporter server --phpfpm.scrape-uri=unix:\/\/\/run\/php-fpm\/www.sock;\/status",
+                "cpuusage": "0.0",
+                "mem": "0.5",
+                "pid": 717,
+                "started": "2025-11-07 11:48:00",
+                "tty": "?",
+                "user": "root",
+                "virtualmemory": 713288
+            },
+            {
+                "cmd": "\/usr\/libexec\/platform-python -Es \/usr\/sbin\/tuned -l -P",
+                "cpuusage": "0.3",
+                "mem": "0.8",
+                "pid": 719,
+                "started": "2025-11-07 11:48:00",
+                "tty": "?",
+                "user": "root",
+                "virtualmemory": 484996
+            },
+            {
+                "cmd": "php-fpm: master process (\/etc\/php-fpm.conf)",
+                "cpuusage": "0.0",
+                "mem": "0.6",
+                "pid": 721,
+                "started": "2025-11-07 11:48:00",
+                "tty": "?",
+                "user": "root",
+                "virtualmemory": 366664
+            },
+            {
+                "cmd": "\/usr\/sbin\/httpd -DFOREGROUND",
+                "cpuusage": "0.0",
+                "mem": "0.3",
+                "pid": 724,
+                "started": "2025-11-07 11:48:00",
+                "tty": "?",
+                "user": "root",
+                "virtualmemory": 265172
+            },
+            {
+                "cmd": "\/usr\/sbin\/lldpd",
+                "cpuusage": "0.0",
+                "mem": "0.1",
+                "pid": 725,
+                "started": "2025-11-07 11:48:00",
+                "tty": "?",
+                "user": "root",
+                "virtualmemory": 107404
+            },
+            {
+                "cmd": "\/usr\/sbin\/sshd -D -oCiphers=aes256-gcm@openssh.com,chacha20-poly1305@openssh.com,aes256-ctr,aes256-cbc,aes128-gcm@openssh.com,aes128-ctr,aes128-cbc -oMACs=hmac-sha2-256-etm@openssh.com,hmac-sha1-etm@openssh.com,umac-128-etm@openssh.com,hmac-sha2-512-etm@openssh.com,hmac-sha2-256,hmac-sha1,umac-128@openssh.com,hmac-sha2-512 -oGSSAPIKexAlgorithms=gss-curve25519-sha256-,gss-nistp256-sha256-,gss-group14-sha256-,gss-group16-sha512-,gss-gex-sha1-,gss-group14-sha1- -oKexAlgorithms=curve25519-sha256,curve25519-sha256@libssh.org,ecdh-sha2-nistp256,ecdh-sha2-nistp384,ecdh-sha2-nistp521,diffie-hellman-group-exchange-sha256,diffie-hellman-group14-sha256,diffie-hellman-group16-sha512,diffie-hellman-group18-sha512,diffie-hellman-group-exchange-sha1,diffie-hellman-group14-sha1 -oHostKeyAlgorithms=ecdsa-sha2-nistp256,ecdsa-sha2-nistp256-cert-v01@openssh.com,ecdsa-sha2-nistp384,ecdsa-sha2-nistp384-cert-v01@openssh.com,ecdsa-sha2-nistp521,ecdsa-sha2-nistp521-cert-v01@openssh.com,ssh-ed25519,ssh-ed25519-cert-v01@openssh.com,rsa-sha2-256,rsa-sha2-256-cert-v01@openssh.com,rsa-sha2-512,rsa-sha2-512-cert-v01@openssh.com,ssh-rsa,ssh-rsa-cert-v01@openssh.com -oPubkeyAcceptedKeyTypes=ecdsa-sha2-nistp256,ecdsa-sha2-nistp256-cert-v01@openssh.com,ecdsa-sha2-nistp384,ecdsa-sha2-nistp384-cert-v01@openssh.com,ecdsa-sha2-nistp521,ecdsa-sha2-nistp521-cert-v01@openssh.com,ssh-ed25519,ssh-ed25519-cert-v01@openssh.com,rsa-sha2-256,rsa-sha2-256-cert-v01@openssh.com,rsa-sha2-512,rsa-sha2-512-cert-v01@openssh.com,ssh-rsa,ssh-rsa-cert-v01@openssh.com -oCASignatureAlgorithms=ecdsa-sha2-nistp256,ecdsa-sha2-nistp384,ecdsa-sha2-nistp521,ssh-ed25519,rsa-sha2-256,rsa-sha2-512,ssh-rsa",
+                "cpuusage": "0.0",
+                "mem": "0.2",
+                "pid": 728,
+                "started": "2025-11-07 11:48:00",
+                "tty": "?",
+                "user": "root",
+                "virtualmemory": 76648
+            },
+            {
+                "cmd": "java -server -Dlogback.configurationFile=\/etc\/zabbix\/zabbix_java_gateway_logback.xml -classpath lib:lib\/android-json-4.3_r3.1.jar:lib\/logback-classic-1.2.9.jar:lib\/logback-core-1.2.9.jar:lib\/slf4j-api-1.7.32.jar:bin\/zabbix-java-gateway-6.4.3.jar -Dzabbix.pidFile=\/var\/run\/zabbix\/zabbix_java_gateway.pid -Dsun.rmi.transport.tcp.responseTimeout=3000 com.zabbix.gateway.JavaGateway",
+                "cpuusage": "0.1",
+                "mem": "1.7",
+                "pid": 738,
+                "started": "2025-11-07 11:48:00",
+                "tty": "?",
+                "user": "zabbix",
+                "virtualmemory": 3337452
+            },
+            {
+                "cmd": "\/usr\/sbin\/zabbix_agentd -c \/etc\/zabbix\/zabbix_agentd.conf",
+                "cpuusage": "0.0",
+                "mem": "0.0",
+                "pid": 745,
+                "started": "2025-11-07 11:48:00",
+                "tty": "?",
+                "user": "zabbix",
+                "virtualmemory": 73992
+            },
+            {
+                "cmd": "\/usr\/sbin\/crond -n",
+                "cpuusage": "0.0",
+                "mem": "0.0",
+                "pid": 746,
+                "started": "2025-11-07 11:48:00",
+                "tty": "?",
+                "user": "root",
+                "virtualmemory": 25856
+            },
+            {
+                "cmd": "\/sbin\/agetty -o -p -- \\u --noclear tty1 linux",
+                "cpuusage": "0.0",
+                "mem": "0.0",
+                "pid": 751,
+                "started": "2025-11-07 11:48:00",
+                "tty": "tty1",
+                "user": "root",
+                "virtualmemory": 6912
+            },
+            {
+                "cmd": "\/usr\/sbin\/zabbix_agentd: collector [idle 1 sec]",
+                "cpuusage": "0.0",
+                "mem": "0.0",
+                "pid": 757,
+                "started": "2025-11-07 11:48:00",
+                "tty": "?",
+                "user": "zabbix",
+                "virtualmemory": 73992
+            },
+            {
+                "cmd": "\/usr\/sbin\/zabbix_agentd: listener #1 [waiting for connection]",
+                "cpuusage": "0.0",
+                "mem": "0.1",
+                "pid": 758,
+                "started": "2025-11-07 11:48:00",
+                "tty": "?",
+                "user": "zabbix",
+                "virtualmemory": 74172
+            },
+            {
+                "cmd": "\/usr\/sbin\/zabbix_agentd: listener #2 [waiting for connection]",
+                "cpuusage": "0.0",
+                "mem": "0.1",
+                "pid": 759,
+                "started": "2025-11-07 11:48:00",
+                "tty": "?",
+                "user": "zabbix",
+                "virtualmemory": 74172
+            },
+            {
+                "cmd": "\/usr\/bin\/containerd",
+                "cpuusage": "0.0",
+                "mem": "1.2",
+                "pid": 763,
+                "started": "2025-11-07 11:48:00",
+                "tty": "?",
+                "user": "root",
+                "virtualmemory": 1362580
+            },
+            {
+                "cmd": "\/usr\/sbin\/zabbix_agentd: listener #3 [waiting for connection]",
+                "cpuusage": "0.0",
+                "mem": "0.1",
+                "pid": 769,
+                "started": "2025-11-07 11:48:00",
+                "tty": "?",
+                "user": "zabbix",
+                "virtualmemory": 74172
+            },
+            {
+                "cmd": "\/usr\/sbin\/zabbix_agentd: active checks #1 [idle 1 sec]",
+                "cpuusage": "0.0",
+                "mem": "0.1",
+                "pid": 771,
+                "started": "2025-11-07 11:48:00",
+                "tty": "?",
+                "user": "zabbix",
+                "virtualmemory": 74124
+            },
+            {
+                "cmd": "\/usr\/sbin\/zabbix_agentd: active checks #2 [idle 1 sec]",
+                "cpuusage": "0.0",
+                "mem": "0.1",
+                "pid": 773,
+                "started": "2025-11-07 11:48:00",
+                "tty": "?",
+                "user": "zabbix",
+                "virtualmemory": 74124
+            },
+            {
+                "cmd": "\/usr\/sbin\/lldpd",
+                "cpuusage": "0.0",
+                "mem": "0.0",
+                "pid": 779,
+                "started": "2025-11-07 11:48:00",
+                "tty": "?",
+                "user": "lldpd",
+                "virtualmemory": 86612
+            },
+            {
+                "cmd": "\/usr\/sbin\/mariadbd",
+                "cpuusage": "2.2",
+                "mem": "16.3",
+                "pid": 789,
+                "started": "2025-11-07 11:48:00",
+                "tty": "?",
+                "user": "mysql",
+                "virtualmemory": 1624404
+            },
+            {
+                "cmd": "php-fpm: pool www",
+                "cpuusage": "0.0",
+                "mem": "0.4",
+                "pid": 832,
+                "started": "2025-11-07 11:48:00",
+                "tty": "?",
+                "user": "apache",
+                "virtualmemory": 371628
+            },
+            {
+                "cmd": "php-fpm: pool www",
+                "cpuusage": "0.0",
+                "mem": "0.4",
+                "pid": 847,
+                "started": "2025-11-07 11:48:00",
+                "tty": "?",
+                "user": "apache",
+                "virtualmemory": 371628
+            },
+            {
+                "cmd": "php-fpm: pool www",
+                "cpuusage": "0.0",
+                "mem": "0.4",
+                "pid": 885,
+                "started": "2025-11-07 11:48:00",
+                "tty": "?",
+                "user": "apache",
+                "virtualmemory": 371628
+            },
+            {
+                "cmd": "php-fpm: pool www",
+                "cpuusage": "0.0",
+                "mem": "0.4",
+                "pid": 926,
+                "started": "2025-11-07 11:48:00",
+                "tty": "?",
+                "user": "apache",
+                "virtualmemory": 371628
+            },
+            {
+                "cmd": "php-fpm: pool www",
+                "cpuusage": "0.0",
+                "mem": "0.4",
+                "pid": 966,
+                "started": "2025-11-07 11:48:00",
+                "tty": "?",
+                "user": "apache",
+                "virtualmemory": 371628
+            },
+            {
+                "cmd": "\/usr\/sbin\/rsyslogd -n",
+                "cpuusage": "0.0",
+                "mem": "0.2",
+                "pid": 999,
+                "started": "2025-11-07 11:48:00",
+                "tty": "?",
+                "user": "root",
+                "virtualmemory": 218596
+            },
+            {
+                "cmd": "php-fpm: pool zabbix",
+                "cpuusage": "0.0",
+                "mem": "0.3",
+                "pid": 1026,
+                "started": "2025-11-07 11:48:00",
+                "tty": "?",
+                "user": "apache",
+                "virtualmemory": 371628
+            },
+            {
+                "cmd": "\/usr\/pgsql-15\/bin\/postmaster -D \/var\/lib\/pgsql\/15\/data\/",
+                "cpuusage": "0.0",
+                "mem": "0.6",
+                "pid": 1033,
+                "started": "2025-11-07 11:48:00",
+                "tty": "?",
+                "user": "postgres",
+                "virtualmemory": 293708
+            },
+            {
+                "cmd": "php-fpm: pool zabbix",
+                "cpuusage": "0.0",
+                "mem": "0.3",
+                "pid": 1040,
+                "started": "2025-11-07 11:48:00",
+                "tty": "?",
+                "user": "apache",
+                "virtualmemory": 371628
+            },
+            {
+                "cmd": "php-fpm: pool zabbix",
+                "cpuusage": "0.0",
+                "mem": "0.3",
+                "pid": 1046,
+                "started": "2025-11-07 11:48:00",
+                "tty": "?",
+                "user": "apache",
+                "virtualmemory": 371628
+            },
+            {
+                "cmd": "php-fpm: pool zabbix",
+                "cpuusage": "0.0",
+                "mem": "0.3",
+                "pid": 1047,
+                "started": "2025-11-07 11:48:00",
+                "tty": "?",
+                "user": "apache",
+                "virtualmemory": 371628
+            },
+            {
+                "cmd": "php-fpm: pool zabbix",
+                "cpuusage": "0.0",
+                "mem": "0.3",
+                "pid": 1064,
+                "started": "2025-11-07 11:48:00",
+                "tty": "?",
+                "user": "apache",
+                "virtualmemory": 371628
+            },
+            {
+                "cmd": "\/usr\/bin\/dockerd -H fd:\/\/ --containerd=\/run\/containerd\/containerd.sock",
+                "cpuusage": "0.0",
+                "mem": "2.1",
+                "pid": 1076,
+                "started": "2025-11-07 11:48:00",
+                "tty": "?",
+                "user": "root",
+                "virtualmemory": 1444288
+            },
+            {
+                "cmd": "postgres: logger",
+                "cpuusage": "0.0",
+                "mem": "0.1",
+                "pid": 1102,
+                "started": "2025-11-07 11:48:00",
+                "tty": "?",
+                "user": "postgres",
+                "virtualmemory": 145088
+            },
+            {
+                "cmd": "postgres: checkpointer",
+                "cpuusage": "0.0",
+                "mem": "0.2",
+                "pid": 1111,
+                "started": "2025-11-07 11:48:00",
+                "tty": "?",
+                "user": "postgres",
+                "virtualmemory": 293840
+            },
+            {
+                "cmd": "postgres: background writer",
+                "cpuusage": "0.0",
+                "mem": "0.1",
+                "pid": 1112,
+                "started": "2025-11-07 11:48:00",
+                "tty": "?",
+                "user": "postgres",
+                "virtualmemory": 293864
+            },
+            {
+                "cmd": "postgres: walwriter",
+                "cpuusage": "0.0",
+                "mem": "0.2",
+                "pid": 1153,
+                "started": "2025-11-07 11:49:00",
+                "tty": "?",
+                "user": "postgres",
+                "virtualmemory": 293708
+            },
+            {
+                "cmd": "postgres: autovacuum launcher",
+                "cpuusage": "0.0",
+                "mem": "0.2",
+                "pid": 1154,
+                "started": "2025-11-07 11:49:00",
+                "tty": "?",
+                "user": "postgres",
+                "virtualmemory": 295344
+            },
+            {
+                "cmd": "postgres: TimescaleDB Background Worker Launcher",
+                "cpuusage": "0.0",
+                "mem": "0.2",
+                "pid": 1155,
+                "started": "2025-11-07 11:49:00",
+                "tty": "?",
+                "user": "postgres",
+                "virtualmemory": 295312
+            },
+            {
+                "cmd": "postgres: logical replication launcher",
+                "cpuusage": "0.0",
+                "mem": "0.1",
+                "pid": 1156,
+                "started": "2025-11-07 11:49:00",
+                "tty": "?",
+                "user": "postgres",
+                "virtualmemory": 295288
+            },
+            {
+                "cmd": "postgres: TimescaleDB Background Worker Scheduler for database 5",
+                "cpuusage": "0.0",
+                "mem": "0.5",
+                "pid": 1160,
+                "started": "2025-11-07 11:49:00",
+                "tty": "?",
+                "user": "postgres",
+                "virtualmemory": 302192
+            },
+            {
+                "cmd": "\/usr\/lib\/polkit-1\/polkitd --no-debug",
+                "cpuusage": "0.0",
+                "mem": "0.6",
+                "pid": 1553,
+                "started": "2025-11-07 11:49:00",
+                "tty": "?",
+                "user": "polkitd",
+                "virtualmemory": 1609944
+            },
+            {
+                "cmd": "[dio\/dm-0]",
+                "cpuusage": "0.0",
+                "mem": "0.0",
+                "pid": 1802,
+                "started": "2025-11-07 11:49:00",
+                "tty": "?",
+                "user": "root",
+                "virtualmemory": 0
+            },
+            {
+                "cmd": "\/usr\/sbin\/zabbix_server -c \/etc\/zabbix\/zabbix_server.conf",
+                "cpuusage": "0.0",
+                "mem": "0.2",
+                "pid": 1902,
+                "started": "2025-11-07 11:49:00",
+                "tty": "?",
+                "user": "zabbix",
+                "virtualmemory": 196692
+            },
+            {
+                "cmd": "\/usr\/sbin\/zabbix_server: ha manager",
+                "cpuusage": "0.0",
+                "mem": "0.1",
+                "pid": 1907,
+                "started": "2025-11-07 11:49:00",
+                "tty": "?",
+                "user": "zabbix",
+                "virtualmemory": 151460
+            },
+            {
+                "cmd": "\/usr\/sbin\/zabbix_server: service manager #1 [processed 4 events, updated 0 event tags, deleted 0 problems, synced 0 service updates, idle 5.008973 sec during 5.009920 sec]",
+                "cpuusage": "0.0",
+                "mem": "0.1",
+                "pid": 1908,
+                "started": "2025-11-07 11:49:00",
+                "tty": "?",
+                "user": "zabbix",
+                "virtualmemory": 196836
+            },
+            {
+                "cmd": "\/usr\/sbin\/zabbix_server: configuration syncer [synced configuration in 0.125013 sec, idle 10 sec]",
+                "cpuusage": "0.3",
+                "mem": "0.9",
+                "pid": 1909,
+                "started": "2025-11-07 11:49:00",
+                "tty": "?",
+                "user": "zabbix",
+                "virtualmemory": 212464
+            },
+            {
+                "cmd": "\/usr\/sbin\/zabbix_server: alert manager #1 [sent 0, failed 0 alerts, idle 5.010662 sec during 5.010818 sec]",
+                "cpuusage": "0.0",
+                "mem": "0.1",
+                "pid": 1915,
+                "started": "2025-11-07 11:49:00",
+                "tty": "?",
+                "user": "zabbix",
+                "virtualmemory": 196960
+            },
+            {
+                "cmd": "\/usr\/sbin\/zabbix_server: alerter #1 [sent 0, failed 0 alerts, idle 461.189334 sec during 464.261828 sec]",
+                "cpuusage": "0.0",
+                "mem": "0.2",
+                "pid": 1916,
+                "started": "2025-11-07 11:49:00",
+                "tty": "?",
+                "user": "zabbix",
+                "virtualmemory": 272732
+            },
+            {
+                "cmd": "\/usr\/sbin\/zabbix_server: alerter #2 [sent 0, failed 0 alerts, idle 20.869034 sec during 20.998139 sec]",
+                "cpuusage": "0.0",
+                "mem": "0.2",
+                "pid": 1917,
+                "started": "2025-11-07 11:49:00",
+                "tty": "?",
+                "user": "zabbix",
+                "virtualmemory": 272736
+            },
+            {
+                "cmd": "\/usr\/sbin\/zabbix_server: alerter #3 [sent 0, failed 0 alerts, idle 459.970993 sec during 460.099034 sec]",
+                "cpuusage": "0.0",
+                "mem": "0.2",
+                "pid": 1918,
+                "started": "2025-11-07 11:49:00",
+                "tty": "?",
+                "user": "zabbix",
+                "virtualmemory": 272644
+            },
+            {
+                "cmd": "\/usr\/sbin\/zabbix_server: preprocessing manager #1 [queued 10, processed 80 values, idle 5.002392 sec during 5.006173 sec]",
+                "cpuusage": "0.1",
+                "mem": "0.6",
+                "pid": 1919,
+                "started": "2025-11-07 11:49:00",
+                "tty": "?",
+                "user": "zabbix",
+                "virtualmemory": 419872
+            },
+            {
+                "cmd": "\/usr\/sbin\/zabbix_server: lld manager #1 [processed 0 LLD rules, idle 5.972171sec during 5.974253 sec]",
+                "cpuusage": "0.0",
+                "mem": "0.1",
+                "pid": 1920,
+                "started": "2025-11-07 11:49:00",
+                "tty": "?",
+                "user": "zabbix",
+                "virtualmemory": 196656
+            },
+            {
+                "cmd": "\/usr\/sbin\/zabbix_server: lld worker #1 [processed 1 LLD rules, idle 12.490333 sec during 12.527520 sec]",
+                "cpuusage": "0.0",
+                "mem": "0.1",
+                "pid": 1921,
+                "started": "2025-11-07 11:49:00",
+                "tty": "?",
+                "user": "zabbix",
+                "virtualmemory": 197132
+            },
+            {
+                "cmd": "\/usr\/sbin\/zabbix_server: lld worker #2 [processed 1 LLD rules, idle 12.038540 sec during 12.068758 sec]",
+                "cpuusage": "0.0",
+                "mem": "0.1",
+                "pid": 1922,
+                "started": "2025-11-07 11:49:00",
+                "tty": "?",
+                "user": "zabbix",
+                "virtualmemory": 197148
+            },
+            {
+                "cmd": "\/usr\/sbin\/zabbix_server: housekeeper [deleted 0 hist\/trends, 0 items\/triggers, 0 events, 0 sessions, 0 alarms, 0 audit items, 0 records in 0.625729 sec, idle for 1 hour(s)]",
+                "cpuusage": "0.0",
+                "mem": "0.1",
+                "pid": 1923,
+                "started": "2025-11-07 11:49:00",
+                "tty": "?",
+                "user": "zabbix",
+                "virtualmemory": 197616
+            },
+            {
+                "cmd": "\/usr\/sbin\/zabbix_server: timer #1 [updated 0 hosts, suppressed 0 events in 0.001615 sec, idle 59 sec]",
+                "cpuusage": "0.0",
+                "mem": "0.2",
+                "pid": 1924,
+                "started": "2025-11-07 11:49:00",
+                "tty": "?",
+                "user": "zabbix",
+                "virtualmemory": 200648
+            },
+            {
+                "cmd": "\/usr\/sbin\/zabbix_server: http poller #1 [got 0 values in 0.000000 sec, idle 5 sec]",
+                "cpuusage": "0.0",
+                "mem": "0.3",
+                "pid": 1925,
+                "started": "2025-11-07 11:49:00",
+                "tty": "?",
+                "user": "zabbix",
+                "virtualmemory": 275312
+            },
+            {
+                "cmd": "\/usr\/sbin\/zabbix_server: discoverer #1 [processed 0 rules in 0.000100 sec, performing discovery]",
+                "cpuusage": "0.0",
+                "mem": "0.3",
+                "pid": 1927,
+                "started": "2025-11-07 11:49:00",
+                "tty": "?",
+                "user": "zabbix",
+                "virtualmemory": 202748
+            },
+            {
+                "cmd": "\/usr\/sbin\/zabbix_server: history syncer #1 [processed 0 values, 0 triggers in 0.000057 sec, idle 1 sec]",
+                "cpuusage": "0.0",
+                "mem": "0.3",
+                "pid": 1928,
+                "started": "2025-11-07 11:49:00",
+                "tty": "?",
+                "user": "zabbix",
+                "virtualmemory": 214292
+            },
+            {
+                "cmd": "\/usr\/sbin\/zabbix_server: history syncer #2 [processed 0 values, 0 triggers in 0.000042 sec, idle 1 sec]",
+                "cpuusage": "0.0",
+                "mem": "0.3",
+                "pid": 1929,
+                "started": "2025-11-07 11:49:00",
+                "tty": "?",
+                "user": "zabbix",
+                "virtualmemory": 214380
+            },
+            {
+                "cmd": "\/usr\/sbin\/zabbix_server: history syncer #3 [processed 0 values, 0 triggers in 0.000037 sec, idle 1 sec]",
+                "cpuusage": "0.0",
+                "mem": "0.4",
+                "pid": 1930,
+                "started": "2025-11-07 11:49:00",
+                "tty": "?",
+                "user": "zabbix",
+                "virtualmemory": 214316
+            },
+            {
+                "cmd": "\/usr\/sbin\/zabbix_server: history syncer #4 [processed 14 values, 6 triggers in 0.007246 sec, idle 1 sec]",
+                "cpuusage": "0.0",
+                "mem": "0.4",
+                "pid": 1931,
+                "started": "2025-11-07 11:49:00",
+                "tty": "?",
+                "user": "zabbix",
+                "virtualmemory": 214308
+            },
+            {
+                "cmd": "\/usr\/sbin\/zabbix_server: escalator #1 [processed 0 escalations in 0.001748 sec, idle 3 sec]",
+                "cpuusage": "0.0",
+                "mem": "0.1",
+                "pid": 1939,
+                "started": "2025-11-07 11:49:00",
+                "tty": "?",
+                "user": "zabbix",
+                "virtualmemory": 196696
+            },
+            {
+                "cmd": "\/usr\/sbin\/zabbix_server: proxy poller #1 [exchanged data with 0 proxies in 0.000045 sec, idle 5 sec]",
+                "cpuusage": "0.0",
+                "mem": "0.1",
+                "pid": 1940,
+                "started": "2025-11-07 11:49:00",
+                "tty": "?",
+                "user": "zabbix",
+                "virtualmemory": 196696
+            },
+            {
+                "cmd": "\/usr\/sbin\/zabbix_server: self-monitoring [processed data in 0.000054 sec, idle 1 sec]",
+                "cpuusage": "0.0",
+                "mem": "0.1",
+                "pid": 1941,
+                "started": "2025-11-07 11:49:00",
+                "tty": "?",
+                "user": "zabbix",
+                "virtualmemory": 196560
+            },
+            {
+                "cmd": "\/usr\/sbin\/zabbix_server: task manager [processed 0 task(s) in 0.000623 sec, idle 5 sec]",
+                "cpuusage": "0.0",
+                "mem": "0.1",
+                "pid": 1942,
+                "started": "2025-11-07 11:49:00",
+                "tty": "?",
+                "user": "zabbix",
+                "virtualmemory": 196676
+            },
+            {
+                "cmd": "\/usr\/sbin\/zabbix_server: poller #1 [got 1 values in 0.001822 sec, idle 1 sec]",
+                "cpuusage": "0.0",
+                "mem": "0.5",
+                "pid": 1945,
+                "started": "2025-11-07 11:49:00",
+                "tty": "?",
+                "user": "zabbix",
+                "virtualmemory": 274996
+            },
+            {
+                "cmd": "\/usr\/sbin\/zabbix_server: poller #2 [got 3 values in 0.000332 sec, idle 1 sec]",
+                "cpuusage": "0.0",
+                "mem": "0.5",
+                "pid": 1946,
+                "started": "2025-11-07 11:49:00",
+                "tty": "?",
+                "user": "zabbix",
+                "virtualmemory": 275104
+            },
+            {
+                "cmd": "\/usr\/sbin\/zabbix_server: poller #3 [got 0 values in 0.000081 sec, idle 1 sec]",
+                "cpuusage": "0.0",
+                "mem": "0.5",
+                "pid": 1948,
+                "started": "2025-11-07 11:49:00",
+                "tty": "?",
+                "user": "zabbix",
+                "virtualmemory": 275168
+            },
+            {
+                "cmd": "\/usr\/sbin\/zabbix_server: poller #4 [got 0 values in 0.000075 sec, idle 1 sec]",
+                "cpuusage": "0.0",
+                "mem": "0.5",
+                "pid": 1949,
+                "started": "2025-11-07 11:49:00",
+                "tty": "?",
+                "user": "zabbix",
+                "virtualmemory": 277868
+            },
+            {
+                "cmd": "\/usr\/sbin\/zabbix_server: poller #5 [got 0 values in 0.000056 sec, idle 1 sec]",
+                "cpuusage": "0.0",
+                "mem": "0.5",
+                "pid": 1950,
+                "started": "2025-11-07 11:49:00",
+                "tty": "?",
+                "user": "zabbix",
+                "virtualmemory": 275160
+            },
+            {
+                "cmd": "\/usr\/sbin\/zabbix_server: unreachable poller #1 [got 2 values in 8.002582 sec, getting values]",
+                "cpuusage": "0.0",
+                "mem": "0.3",
+                "pid": 1951,
+                "started": "2025-11-07 11:49:00",
+                "tty": "?",
+                "user": "zabbix",
+                "virtualmemory": 198148
+            },
+            {
+                "cmd": "\/usr\/sbin\/zabbix_server: trapper #1 [processed data in 0.000139 sec, waiting for connection]",
+                "cpuusage": "0.0",
+                "mem": "0.1",
+                "pid": 1952,
+                "started": "2025-11-07 11:49:00",
+                "tty": "?",
+                "user": "zabbix",
+                "virtualmemory": 196700
+            },
+            {
+                "cmd": "\/usr\/sbin\/zabbix_server: trapper #2 [processed data in 0.000135 sec, waiting for connection]",
+                "cpuusage": "0.0",
+                "mem": "0.1",
+                "pid": 1953,
+                "started": "2025-11-07 11:49:00",
+                "tty": "?",
+                "user": "zabbix",
+                "virtualmemory": 196700
+            },
+            {
+                "cmd": "\/usr\/sbin\/zabbix_server: trapper #3 [processed data in 0.000162 sec, waiting for connection]",
+                "cpuusage": "0.0",
+                "mem": "0.1",
+                "pid": 1954,
+                "started": "2025-11-07 11:49:00",
+                "tty": "?",
+                "user": "zabbix",
+                "virtualmemory": 196700
+            },
+            {
+                "cmd": "\/usr\/sbin\/zabbix_server: trapper #4 [processed data in 0.000143 sec, waiting for connection]",
+                "cpuusage": "0.0",
+                "mem": "0.1",
+                "pid": 1955,
+                "started": "2025-11-07 11:49:00",
+                "tty": "?",
+                "user": "zabbix",
+                "virtualmemory": 196700
+            },
+            {
+                "cmd": "\/usr\/sbin\/zabbix_server: trapper #5 [processed data in 0.000131 sec, waiting for connection]",
+                "cpuusage": "0.0",
+                "mem": "0.1",
+                "pid": 1958,
+                "started": "2025-11-07 11:49:00",
+                "tty": "?",
+                "user": "zabbix",
+                "virtualmemory": 196700
+            },
+            {
+                "cmd": "\/usr\/sbin\/zabbix_server: icmp pinger #1 [pinging hosts]",
+                "cpuusage": "0.0",
+                "mem": "0.1",
+                "pid": 1960,
+                "started": "2025-11-07 11:49:00",
+                "tty": "?",
+                "user": "zabbix",
+                "virtualmemory": 203744
+            },
+            {
+                "cmd": "\/usr\/sbin\/zabbix_server: alert syncer [queued 0 alerts(s), flushed 0 result(s) in 0.004398 sec, idle 1 sec]",
+                "cpuusage": "0.0",
+                "mem": "0.1",
+                "pid": 1961,
+                "started": "2025-11-07 11:49:00",
+                "tty": "?",
+                "user": "zabbix",
+                "virtualmemory": 196688
+            },
+            {
+                "cmd": "\/usr\/sbin\/zabbix_server: history poller #1 [got 1 values in 0.000304 sec, idle 1 sec]",
+                "cpuusage": "0.0",
+                "mem": "0.2",
+                "pid": 1963,
+                "started": "2025-11-07 11:49:00",
+                "tty": "?",
+                "user": "zabbix",
+                "virtualmemory": 197068
+            },
+            {
+                "cmd": "\/usr\/sbin\/zabbix_server: history poller #2 [got 0 values in 0.000019 sec, idle 1 sec]",
+                "cpuusage": "0.0",
+                "mem": "0.2",
+                "pid": 1964,
+                "started": "2025-11-07 11:49:00",
+                "tty": "?",
+                "user": "zabbix",
+                "virtualmemory": 197068
+            },
+            {
+                "cmd": "\/usr\/sbin\/zabbix_server: history poller #3 [got 0 values in 0.000022 sec, idle 1 sec]",
+                "cpuusage": "0.0",
+                "mem": "0.2",
+                "pid": 1968,
+                "started": "2025-11-07 11:49:00",
+                "tty": "?",
+                "user": "zabbix",
+                "virtualmemory": 197068
+            },
+            {
+                "cmd": "\/usr\/sbin\/zabbix_server: history poller #4 [got 0 values in 0.000022 sec, idle 1 sec]",
+                "cpuusage": "0.0",
+                "mem": "0.2",
+                "pid": 1970,
+                "started": "2025-11-07 11:49:00",
+                "tty": "?",
+                "user": "zabbix",
+                "virtualmemory": 197068
+            },
+            {
+                "cmd": "\/usr\/sbin\/zabbix_server: history poller #5 [got 0 values in 0.000030 sec, idle 1 sec]",
+                "cpuusage": "0.0",
+                "mem": "0.2",
+                "pid": 1971,
+                "started": "2025-11-07 11:49:00",
+                "tty": "?",
+                "user": "zabbix",
+                "virtualmemory": 197068
+            },
+            {
+                "cmd": "\/usr\/sbin\/zabbix_server: availability manager #1 [queued 1, processed 1 values, idle 4.998593 sec during 5.002918 sec]",
+                "cpuusage": "0.0",
+                "mem": "0.1",
+                "pid": 1972,
+                "started": "2025-11-07 11:49:00",
+                "tty": "?",
+                "user": "zabbix",
+                "virtualmemory": 196688
+            },
+            {
+                "cmd": "\/usr\/sbin\/zabbix_server: trigger housekeeper [deleted 0 problems records in 0.031019 sec, idle for 60 second(s)]",
+                "cpuusage": "0.0",
+                "mem": "0.1",
+                "pid": 1973,
+                "started": "2025-11-07 11:49:00",
+                "tty": "?",
+                "user": "zabbix",
+                "virtualmemory": 196676
+            },
+            {
+                "cmd": "\/usr\/sbin\/zabbix_server: odbc poller #1 [got 0 values in 0.000095 sec, idle 5 sec]",
+                "cpuusage": "0.0",
+                "mem": "0.1",
+                "pid": 1974,
+                "started": "2025-11-07 11:49:00",
+                "tty": "?",
+                "user": "zabbix",
+                "virtualmemory": 196560
+            },
+            {
+                "cmd": "glpi-agent: running task Inventory",
+                "cpuusage": "0.0",
+                "mem": "1.9",
+                "pid": 2681,
+                "started": "2025-11-07 12:00:00",
+                "tty": "?",
+                "user": "root",
+                "virtualmemory": 141604
+            },
+            {
+                "cmd": "\/usr\/sbin\/httpd -DFOREGROUND",
+                "cpuusage": "0.0",
+                "mem": "0.2",
+                "pid": 67600,
+                "started": "2025-11-09 03:34:00",
+                "tty": "?",
+                "user": "apache",
+                "virtualmemory": 270196
+            },
+            {
+                "cmd": "\/usr\/sbin\/httpd -DFOREGROUND",
+                "cpuusage": "0.0",
+                "mem": "0.4",
+                "pid": 67602,
+                "started": "2025-11-09 03:34:00",
+                "tty": "?",
+                "user": "apache",
+                "virtualmemory": 1786380
+            },
+            {
+                "cmd": "\/usr\/sbin\/httpd -DFOREGROUND",
+                "cpuusage": "0.0",
+                "mem": "0.4",
+                "pid": 67603,
+                "started": "2025-11-09 03:34:00",
+                "tty": "?",
+                "user": "apache",
+                "virtualmemory": 1917516
+            },
+            {
+                "cmd": "\/usr\/sbin\/httpd -DFOREGROUND",
+                "cpuusage": "0.0",
+                "mem": "0.3",
+                "pid": 67604,
+                "started": "2025-11-09 03:34:00",
+                "tty": "?",
+                "user": "apache",
+                "virtualmemory": 1786380
+            },
+            {
+                "cmd": "php-fpm: pool www",
+                "cpuusage": "0.0",
+                "mem": "0.4",
+                "pid": 132109,
+                "started": "2025-11-10 19:10:00",
+                "tty": "?",
+                "user": "apache",
+                "virtualmemory": 371628
+            },
+            {
+                "cmd": "[kworker\/u4:0-events_unbound]",
+                "cpuusage": "0.0",
+                "mem": "0.0",
+                "pid": 153714,
+                "started": "2025-11-11 08:29:00",
+                "tty": "?",
+                "user": "root",
+                "virtualmemory": 0
+            },
+            {
+                "cmd": "[kworker\/0:3-events]",
+                "cpuusage": "0.0",
+                "mem": "0.0",
+                "pid": 155901,
+                "started": "2025-11-11 09:50:00",
+                "tty": "?",
+                "user": "root",
+                "virtualmemory": 0
+            },
+            {
+                "cmd": "[kworker\/1:0-cgroup_destroy]",
+                "cpuusage": "0.0",
+                "mem": "0.0",
+                "pid": 157098,
+                "started": "2025-11-11 10:35:00",
+                "tty": "?",
+                "user": "root",
+                "virtualmemory": 0
+            },
+            {
+                "cmd": "[kworker\/u4:2-xfs-cil\/dm-0]",
+                "cpuusage": "0.0",
+                "mem": "0.0",
+                "pid": 157303,
+                "started": "2025-11-11 10:43:00",
+                "tty": "?",
+                "user": "root",
+                "virtualmemory": 0
+            },
+            {
+                "cmd": "[kworker\/1:1-cgroup_pidlist_destroy]",
+                "cpuusage": "0.0",
+                "mem": "0.0",
+                "pid": 157739,
+                "started": "2025-11-11 11:00:00",
+                "tty": "?",
+                "user": "root",
+                "virtualmemory": 0
+            },
+            {
+                "cmd": "[kworker\/0:1-ata_sff]",
+                "cpuusage": "0.0",
+                "mem": "0.0",
+                "pid": 157741,
+                "started": "2025-11-11 11:00:00",
+                "tty": "?",
+                "user": "root",
+                "virtualmemory": 0
+            },
+            {
+                "cmd": "[kworker\/0:0-events]",
+                "cpuusage": "0.0",
+                "mem": "0.0",
+                "pid": 157899,
+                "started": "2025-11-11 11:05:00",
+                "tty": "?",
+                "user": "root",
+                "virtualmemory": 0
+            },
+            {
+                "cmd": "glpi-agent: task Inventory",
+                "cpuusage": "22.3",
+                "mem": "2.4",
+                "pid": 157988,
+                "started": "2025-11-11 11:09:00",
+                "tty": "?",
+                "user": "root",
+                "virtualmemory": 245952
+            },
+            {
+                "cmd": "\/usr\/lib\/systemd\/systemd --user",
+                "cpuusage": "4.5",
+                "mem": "0.2",
+                "pid": 158039,
+                "started": "2025-11-11 11:09:00",
+                "tty": "?",
+                "user": "postgres",
+                "virtualmemory": 89472
+            },
+            {
+                "cmd": "(sd-pam)",
+                "cpuusage": "0.0",
+                "mem": "0.0",
+                "pid": 158044,
+                "started": "2025-11-11 11:09:00",
+                "tty": "?",
+                "user": "postgres",
+                "virtualmemory": 224248
+            },
+            {
+                "cmd": "sh -c \/usr\/sbin\/fping -C3 -i1 2>&1 <\/tmp\/zabbix_server_1960.pinger;\/usr\/sbin\/fping6 -C3 -i1 2>&1 <\/tmp\/zabbix_server_1960.pinger;",
+                "cpuusage": "0.0",
+                "mem": "0.0",
+                "pid": 158045,
+                "started": "2025-11-11 11:09:00",
+                "tty": "?",
+                "user": "zabbix",
+                "virtualmemory": 14852
+            },
+            {
+                "cmd": "\/usr\/sbin\/fping -C3 -i1",
+                "cpuusage": "0.0",
+                "mem": "0.0",
+                "pid": 158046,
+                "started": "2025-11-11 11:09:00",
+                "tty": "?",
+                "user": "zabbix",
+                "virtualmemory": 8056
+            },
+            {
+                "cmd": "[kworker\/1:2-rcu_gp]",
+                "cpuusage": "0.0",
+                "mem": "0.0",
+                "pid": 158047,
+                "started": "2025-11-11 11:09:00",
+                "tty": "?",
+                "user": "root",
+                "virtualmemory": 0
+            },
+            {
+                "cmd": "[kworker\/1:3-events]",
+                "cpuusage": "0.0",
+                "mem": "0.0",
+                "pid": 158048,
+                "started": "2025-11-11 11:09:00",
+                "tty": "?",
+                "user": "root",
+                "virtualmemory": 0
+            },
+            {
+                "cmd": "[kworker\/u4:1-events_unbound]",
+                "cpuusage": "0.0",
+                "mem": "0.0",
+                "pid": 158076,
+                "started": "2025-11-11 11:09:00",
+                "tty": "?",
+                "user": "root",
+                "virtualmemory": 0
+            },
+            {
+                "cmd": "sh -c ps -A -o user,pid,pcpu,pmem,vsz,tty,etime,command 2>\/dev\/null",
+                "cpuusage": "0.0",
+                "mem": "0.0",
+                "pid": 158152,
+                "started": "2025-11-11 11:09:00",
+                "tty": "?",
+                "user": "root",
+                "virtualmemory": 11924
+            },
+            {
+                "cmd": "ps -A -o user,pid,pcpu,pmem,vsz,tty,etime,command",
+                "cpuusage": "0.0",
+                "mem": "0.0",
+                "pid": 158153,
+                "started": "2025-11-11 11:09:00",
+                "tty": "?",
+                "user": "root",
+                "virtualmemory": 44708
+            }
+        ],
+        "versionclient": "GLPI-Agent_v1.15",
+        "versionprovider": {
+            "comments": [
+                "Build on Linux pkrvmf6wy0o8zjz 6.11.0-1014-azure 1424.04.1-Ubuntu SMP Thu Apr 24 17:41:03 UTC 2025 x86_64 x86_64 x86_64 GNULinux",
+                "Source time: 2025-06-09 12:59:48 UTC"
+            ],
+            "etime": 8,
+            "name": "GLPI",
+            "perl_exe": "\/usr\/bin\/perl",
+            "perl_version": "v5.26.3",
+            "program": "glpi-agent: waiting",
+            "version": "1.15"
+        }
+    },
+    "deviceid": "glpi-2025-09-17-19-11-21",
+    "itemtype": "Computer",
+    "partial": true
+}

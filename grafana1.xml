@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Grafana Dashboards</title>
+  <link href="http://172.16.195.3:3000/"/>
+  <updated>2025-09-11T07:53:25Z</updated>
+  <author>
+    <name>Monitoring System</name>
+  </author>
+  <id>urn:uuid:glpi-grafana-feed</id>
+
+  <entry>
+    <title>Main Grafana Dashboard</title>
+    <link href="http://172.16.195.3:3000/d/r3eCt7LnWh/glpi-assets?orgId=1&amp;from=2025-08-12T07:53:25.893Z&amp;to=2025-09-11T07:53:25.893Z&amp;timezone=browser&amp;refresh=30s"/>
+    <id>urn:uuid:glpi-grafana-dashboard</id>
+    <updated>2025-09-11T07:53:25Z</updated>
+    <summary>Click to open the Main Monitoring Dashboard in Grafana.</summary>
+  </entry>
+</feed>
+
